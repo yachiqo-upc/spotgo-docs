@@ -12,7 +12,7 @@ SpotGo busca reducir el tiempo que los conductores dedican a encontrar estaciona
 
 - Consulta de disponibilidad y estacionamientos en un mapa integrado con MapLibre y mapas base de OpenStreetMap; Google Maps abre la navegación externa.
 - Registro de vehículos y creación de reservas para conductores registrados.
-- Procesamiento de pagos digitales, suscripciones, comprobantes virtuales y facturación electrónica.
+- Procesamiento de pagos digitales, suscripciones, comprobantes virtuales y registro de documentos de facturación.
 - Registro de sesiones de visitantes por parte del administrador del estacionamiento para conductores sin cuenta. El pago se confirma físicamente mediante efectivo o POS, fuera de SpotGo.
 - Monitoreo de la ocupación física mediante sensores, sin identificar vehículos ni leer placas automáticamente.
 - Notificaciones operativas y de negocio mediante Firebase Cloud Messaging.
@@ -30,7 +30,7 @@ La documentación describe un monolito modular orientado al dominio, organizado 
 - Mapa integrado con MapLibre y OpenStreetMap, navegación externa con Google Maps e integración opcional con Firebase Cloud Messaging.
 - Comunicación con sensores físicos IoT mediante MQTT/HTTP para reportar la ocupación.
 - Landing Page publicada en GitHub Pages y SpotGo Administration Web App desplegada como Static Site en Render.
-- SpotGo Driver Android App y SpotGo Parking Admin Flutter App distribuidas mediante Firebase App Distribution.
+- Distribución de las compilaciones de SpotGo Driver Android App y SpotGo Parking Admin Flutter App prevista mediante Firebase App Distribution.
 
 ## Equipo
 

@@ -36,10 +36,10 @@ Los controladores REST implementados son `AuthenticationController`, `AccountsCo
 | Link Google identity | `POST /api/v1/authentication/google/link` | Requiere sesión SpotGo; vincula el subject verificado sin combinar cuentas. |
 | Refresh / sign out | `POST /api/v1/authentication/refresh`, `POST /api/v1/authentication/sign-out` | Rota el refresh token de un solo uso o revoca la sesión actual. |
 | Password reset | `POST /api/v1/authentication/password-reset/request`, `POST /api/v1/authentication/password-reset/confirm` | Solicita y valida un código de un solo uso; la entrega de correo requiere configuración de Resend. |
-| Account and role administration | `/api/v1/accounts` | Consultar la propia cuenta/asignación; SUPER_ADMIN lista cuentas, cambia estados y asigna roles/tenants. `POST /api/v1/accounts/parking-admin` crea una cuenta PARKING_ADMIN, su asignación y perfil, y envía el código de configuración por correo. |
+| Account and role administration | `/api/v1/accounts` | Consultar la propia cuenta/asignación; SUPER_ADMIN lista cuentas, cambia estados y asigna roles/tenants. `POST /api/v1/accounts/parking-admin` crea una cuenta PARKING_ADMIN, su asignación y perfil, y envía el código de configuración por correo. `POST /api/v1/accounts/super-admin` invita a otro SuperAdmin mediante un código de configuración de un solo uso y crea una asignación sin Tenant. |
 | Tenant onboarding | `POST /api/v1/tenants/onboard` | SUPER_ADMIN crea Tenant y su primer Parking Admin con perfil e invitación por correo en una transacción; si falla el envío, se revierte el alta. |
 | Session administration | `/api/v1/sessions/me`, `/api/v1/sessions/{sessionId}` | Lista o revoca sesiones propias. |
-| Audit queries | `GET /api/v1/audit-entries` | SUPER_ADMIN consulta registros paginados y opcionalmente filtra por cuenta. |
+| Audit queries | `GET /api/v1/audit-entries` | SUPER_ADMIN consulta registros paginados del más reciente al más antiguo, con filtros opcionales por cuenta y acción. El panel solicita 25 registros por página y omite los eventos `SIGN_IN` de la vista. Los eventos de inicio de sesión se conservan en el backend. `GET /api/v1/audit-entries/actions` devuelve las acciones disponibles para el filtro. |
 
 #### *2.6.2.3. Application Layer*
 

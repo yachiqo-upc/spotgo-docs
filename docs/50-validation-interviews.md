@@ -30,48 +30,42 @@
 
 ### 4.3.2. Registro de Entrevistas
 
-**Validation Interviews Link:**  
-
-Para este avance solo se realizaron dos entrevistas de validación del segundo segmento objetivo, los links son los siguientes:
-
-**Segmento 2 - Entrevista 1:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQB5Y48qLbbATrWbNrHO60OqAV5LDFKE2rZUsFCPLlH2aMw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=tAxCYT](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQB5Y48qLbbATrWbNrHO60OqAV5LDFKE2rZUsFCPLlH2aMw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=tAxCYT)
-
-**Segmento 2 - Entrevista 2:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202317099_upc_edu_pe/IQDFsv_1MktRT7swwTKSrgwzATd-cYJfjOzia7WXJ15KiR4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=OZH2HL](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202317099_upc_edu_pe/IQDFsv_1MktRT7swwTKSrgwzATd-cYJfjOzia7WXJ15KiR4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=OZH2HL)
+**Validation Interviews Link:**
 
 **Primer Segmento Objetivo (Administradores de estacionamientos)**
 
 ***Entrevista 1***
 
-| Screenshot: | [Completar] |
+| Screenshot: |  |
 | --- | --- |
-| Inicia: | [Completar] |
-| Duración: | [Completar] |
-| Nombre completo: | [Completar] |
-| Edad: | [Completar] |
-| Distrito: | [Completar] |
-| Resumen: | [Completar] |
+| Inicia: |  |
+| Duración: |  |
+| Nombre completo: |  |
+| Edad: |  |
+| Distrito: |  |
+| Resumen: |  |
 
 ***Entrevista 2***
 
-| Screenshot: | [Completar] |
+| Screenshot: |  |
 | --- | --- |
-| Inicia: | [Completar] |
-| Duración: | [Completar] |
-| Nombre completo: | [Completar] |
-| Edad: | [Completar] |
-| Distrito: | [Completar] |
-| Resumen: | [Completar] |
+| Inicia: |  |
+| Duración: |  |
+| Nombre completo: |  |
+| Edad: |  |
+| Distrito: |  |
+| Resumen: |  |
 
 ***Entrevista 3***
 
-| Screenshot: | [Completar] |
+| Screenshot: |  |
 | --- | --- |
-| Inicia: | [Completar] |
-| Duración: | [Completar] |
-| Nombre completo: | [Completar] |
-| Edad: | [Completar] |
-| Distrito: | [Completar] |
-| Resumen: | [Completar] |
+| Inicia: |  |
+| Duración: |  |
+| Nombre completo: |  |
+| Edad: |  |
+| Distrito: |  |
+| Resumen: |  |
 
 **Segundo Segmento Objetivo (Conductores)**
 
@@ -79,7 +73,7 @@ Para este avance solo se realizaron dos entrevistas de validación del segundo s
 
 | Screenshot: | ![Entrevista S2 1](../assets/images/interviews/validation/entrevista-2-1.png) |
 | --- | --- |
-| Inicia: | 00:00 |
+| Inicia: |  |
 | Duración: | 12:49 |
 | Nombre completo: | Alberto Costa Franca |
 | Edad: | 28 años |
@@ -90,22 +84,22 @@ Para este avance solo se realizaron dos entrevistas de validación del segundo s
 
 | Screenshot: | ![Entrevista S2 2](../assets/images/interviews/validation/entrevista-2-2.png) |
 | --- | --- |
-| Inicia: | 12:50 |
+| Inicia: |  |
 | Duración: | 13:17 |
 | Nombre completo: | Óscar Vara |
-| Edad:** | 21 años |
-| Distrito: | Jesus Maria |
+| Edad: | 21 años |
+| Distrito: | Jesús María |
 | Resumen: | Óscar probó la app mediante un emulador y considera que el flujo de reserva es intuitivo y fácil de seguir: elegir el lugar en el mapa, la hora y el vehículo, pagar y recibir un QR único, lo que le ahorra el tiempo de esperar y buscar estacionamiento. Indica que, a diferencia de un estacionamiento presencial donde solo se ve la tarifa y las plazas disponibles, la app agrega términos como distancia, cubierta y saldo pendiente, que le resultan útiles para facilitar la reserva. Ante un error al elegir el vehículo, la fecha o la duración, le gustaría poder editar solo ese campo sin perder el avance; aceptaría pagar una penalidad si el error fuera suyo, pero apelaría si fuera del sistema. Considera que las pestañas inferiores resultan familiares y sencillas de usar (historial de reservas, lugares de estacionamiento y perfil). Valora que el resumen previo al pago muestre vehículo, hora y lugar, porque le da confianza de que los datos son correctos. Señala que la verificación con un código de seis dígitos puede resultar engorrosa, sobre todo si debe buscarlo en otra aplicación o si no llega, pero la considera un buen método de autenticación y necesario. Describe el mapa como interactivo, pues muestra solo el estacionamiento y su costo por hora, a diferencia de Google Maps, que presenta muchos negocios. Considera claras las validaciones de cada campo y mensajes como "no hay una cuenta registrada con este correo", por lo que no se perdería en el flujo. Finalmente, indica que no vio una sección de ayuda y le gustaría contar con un chat en vivo con un asesor, porque un ticket de soporte no es una comunicación directa, sobre todo en casos urgentes. |
 
 ***Entrevista 3***
 
-| Screenshot: | [Completar] |
+| Screenshot: |  |
 | --- | --- |
-| Inicia: | [Completar] |
-| Duración: | [Completar] |
-| Nombre completo: | [Completar] |
-| Edad: | [Completar] |
-| Distrito: | [Completar] |
-| Resumen: | [Completar] |
+| Inicia: |  |
+| Duración: |  |
+| Nombre completo: |  |
+| Edad: |  |
+| Distrito: |  |
+| Resumen: |  |
 
 ### 4.3.3. Evaluaciones según heurísticas

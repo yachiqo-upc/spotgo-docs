@@ -200,7 +200,7 @@ Finalmente, la navegación mantendrá una estructura consistente entre las difer
 
 ### 3.1.3. Landing Page UI Design
 
-Esta sección presenta el diseño de la interfaz de la Landing Page de SpotGo, organizada en **Home, The apps, How it works, About the product, About the team y FAQ**. El wireframe define la estructura y jerarquía de esas secciones; el mock-up muestra su apariencia visual, las tarjetas informativas de las aplicaciones, la presentación del producto y del equipo, y las preguntas frecuentes.
+Esta sección presenta el diseño inicial de la interfaz de la Landing Page de SpotGo, organizada en **Home, The apps, How it works, About the product, About the team y FAQ**. El wireframe define la estructura y jerarquía de esas secciones; el mock-up muestra su apariencia visual, las tarjetas informativas de las aplicaciones, la presentación del producto y del equipo, y las preguntas frecuentes.
 
 #### *3.1.3.1. Landing Page Wireframe*
 
@@ -211,6 +211,8 @@ Esta sección presenta el diseño de la interfaz de la Landing Page de SpotGo, o
 
 *Figura 44 (Mock-up de la landing page)*  
 ![Landing Page Mock-up](../assets/images/figures/44-landing-page-mock-up.png)
+
+El rediseño aplicado como mejora continua del Sprint 3 se presenta en la sección 4.2.3.6 y su publicación en GitHub Pages se documenta en la sección 4.2.3.8.
 
 ### 3.1.4. Applications UX/UI Design
 

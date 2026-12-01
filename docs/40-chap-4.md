@@ -38,7 +38,7 @@ Se listan a continuación las herramientas utilizadas y previstas a lo largo del
   - **Render:** Plataforma para desplegar el Backend como Web Service y la aplicación web administrativa como Static Site. [Web Services](https://render.com/docs/web-services), [Static Sites](https://render.com/docs/static-sites) y [Docker](https://render.com/docs/docker).
   - **GitHub Pages:** Hosting de la Landing Page estática. [Referencia: GitHub Pages](https://docs.github.com/en/pages)
   - **Git & GitHub:** Control de versiones, colaboración y repositorios de código fuente. [Descarga: Git](https://git-scm.com/downloads) y [Referencia: GitHub](https://docs.github.com/)
-  - **Firebase App Distribution:** Plataforma utilizada para distribuir las versiones de prueba de las dos aplicaciones móviles a sus usuarios testers. [Referencia: Firebase App Distribution](https://firebase.google.com/docs/app-distribution/)
+  - **Firebase App Distribution:** Plataforma prevista para distribuir las compilaciones Android de Driver y Parking Admin a los evaluadores. [Referencia: Firebase App Distribution](https://firebase.google.com/docs/app-distribution/)
 
 #### 4.1.2. Source Code Management
 
@@ -75,7 +75,7 @@ Se establece el uso estricto del idioma **inglés (en_US)** para la denominació
 
 #### 4.1.4. Software Deployment Configuration
 
-La Landing Page se publica en **GitHub Pages**. El Backend, implementado como monolito modular en una única aplicación Spring Boot, se despliega en **Render** como Web Service y se conecta con una única instancia PostgreSQL en **Neon**. La página web administrativa de SpotGo para SuperAdmin se despliega en Render como Static Site y se desarrolla con Angular, TypeScript y Angular Material. Las aplicaciones móviles de Driver y Parking Admin son clientes independientes y sus versiones de prueba se distribuyen mediante **Firebase App Distribution**.
+La Landing Page se publica en **GitHub Pages**. El Backend, implementado como monolito modular en una única aplicación Spring Boot, se despliega en **Render** como Web Service y se conecta con una única instancia PostgreSQL en **Neon**. La página web administrativa de SpotGo para SuperAdmin se despliega en Render como Static Site y se desarrolla con Angular, TypeScript y Angular Material. Las aplicaciones móviles de Driver y Parking Admin son clientes independientes y sus versiones de prueba se distribuirán mediante **Firebase App Distribution**.
 
 **Landing Page: GitHub Pages**
 
@@ -157,11 +157,11 @@ Para generar un APK de Parking Admin, ejecutar `flutter pub get` y `flutter buil
 
 **SpotGo Administration Web App: Angular y Render Static Site**
 
-La página web administrativa de SpotGo es exclusiva para SuperAdmin y se desarrolla con Angular, TypeScript y Angular Material. Se publica en Render como Static Site, separada del Backend Web Service. Para configurarla, se conecta el repositorio `spotgo-admin-web-app`, se selecciona la rama `main`, se define el comando de compilación disponible en `package.json` y se indica el directorio generado por Angular según `angular.json`. Render publica los archivos estáticos en una URL HTTPS y puede desplegar automáticamente los cambios de la rama configurada ([Static Sites](https://render.com/docs/static-sites)). Si la aplicación usa rutas del lado del cliente, se configura la reescritura necesaria hacia `index.html` ([redirects and rewrites](https://render.com/docs/redirects-rewrites)).
+La página web administrativa de SpotGo es exclusiva para SuperAdmin y se desarrolla con Angular, TypeScript y Angular Material. Se publica en Render como Static Site, separada del Backend Web Service. Para configurarla, se conecta el repositorio `spotgo-admin-web-app`, se selecciona la rama `main`, se define el comando de compilación disponible en `package.json` y se indica el directorio generado por Angular según `angular.json`. Render publica los archivos estáticos en una URL HTTPS y puede desplegar automáticamente los cambios de la rama configurada ([Static Sites](https://render.com/docs/static-sites)). El `render.yaml` configura `npm ci --include=dev && npm run build:render`, publica `dist/spotgo-admin-web-app/browser` y reescribe las rutas hacia `index.html` ([redirects and rewrites](https://render.com/docs/redirects-rewrites)). El Static Site requiere `SPOTGO_API_BASE_URL` con la URL HTTPS del backend terminada en `/api/v1`. En el backend, `CORS_ALLOWED_ORIGIN` debe coincidir con el origen HTTPS del panel.
 
 **Distribución móvil: Firebase App Distribution**
 
-Las versiones de prueba de SpotGo Driver Android App y SpotGo Parking Admin Flutter App están disponibles mediante Firebase App Distribution para los usuarios testers autorizados. La plataforma permite distribuir nuevas compilaciones Android desde la consola, Firebase CLI o Gradle ([documentación](https://firebase.google.com/docs/app-distribution/)).
+La distribución de las compilaciones de SpotGo Driver Android App y SpotGo Parking Admin Flutter App a los evaluadores está pendiente. La sección 4.2.3.8 incluye las fichas y capturas de cada versión. Firebase App Distribution permite distribuir compilaciones Android desde la consola, Firebase CLI o Gradle ([documentación](https://firebase.google.com/docs/app-distribution/)).
 
 **Diagrama C4 de despliegue**
 

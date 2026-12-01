@@ -66,7 +66,7 @@ La Application Layer coordina los casos de uso centrales mediante `ParkingComman
 
 | Command | Command Handler | Resultado |
 | --- | --- | --- |
-| Create or update Tenant | `TenantsController` / `ParkingCommandServiceImpl` | SuperAdmin crea el Tenant; Parking Admin actualiza datos y `rules` JSONB de su Tenant. `POST /api/v1/tenants/onboard` crea atómicamente el Tenant y su primer Parking Admin con perfil e invitación. |
+| Create or update Tenant | `TenantsController` / `ParkingCommandServiceImpl` | SuperAdmin crea y administra los Tenants, incluida su activación o suspensión. Parking Admin puede actualizar los datos y las `rules` JSONB del Tenant que tiene asignado. `POST /api/v1/tenants/onboard` crea atómicamente el Tenant y su primer Parking Admin con perfil e invitación. |
 | Configure tenant, zones, and spots | ParkingCommandServiceImpl | Crea y actualiza Tenants, Parking Zones y Parking Spots. Las zonas guardan `allowed_profile_types` para TAXI, EMPLOYEE y PRIVATE. |
 | Check availability | ParkingQueryServiceImpl | Calcula bookability por zona e intervalo con estado operativo, reservas, holds, sesiones abiertas y ocupación física consultada a Monitoring. |
 | Create reservation | ParkingCommandServiceImpl | Valida titularidad y estado del Vehicle, el tipo permitido en la zona, deuda, disponibilidad e intervalo; crea PENDING_PAYMENT con un hold en la propia fila Reservation. |
