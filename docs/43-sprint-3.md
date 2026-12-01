@@ -330,9 +330,9 @@ El comprobante virtual de una reserva se obtiene en PDF. El contrato de facturac
 
 ![Figura 154](../assets/images/sprint-3/fig-154-swagger-subscriptions-billing.png)
 
-*Figura 155 (OpenAPI/Swagger: B2B Onboarding)*
+*Figura 155 (OpenAPI/Swagger: Floor Plans)*
 
-![Figura 155](../assets/images/sprint-3/fig-155-swagger-b2b-onboarding.png)
+![Figura 155](../assets/images/sprint-3/fig-155-swagger-floor-plans.png)
 
 #### *4.2.3.8. Software Deployment Evidence for Sprint Review*
 
