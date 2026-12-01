@@ -6,9 +6,9 @@
     <p><strong>Aplicaciones para Dispositivos Móviles</strong></p>
     <p>NRC</p>
     <p><strong>13984</strong></p>
-    <p><strong>Informe del Trabajo Final</strong></p>
     <p>Docente</p>
     <p><strong>Quevedo Velasco, David Gerardo</strong></p><br>
+    <p><strong>Informe de Trabajo Final</strong></p>
     <p>Equipo</p>
     <p><strong>Yachiqo</strong></p>
     <p>Proyecto</p>
@@ -45,7 +45,7 @@
       </tbody>
     </table>
     <br><p><strong>Período 202620</strong></p><br>
-    <p><strong>Noviembre 2026</strong></p>
+    <p><strong>Diciembre 2026</strong></p>
 </div>
 
 ---
@@ -76,7 +76,7 @@
 | 0.3.4 | 12/11/26 | @AdrixRyz | docs: realizar correcciones finales para el AV2 |
 | 0.4.0 | 28/11/26 | @AdrixRyz | docs: corregir los comentarios del AV2 |
 | 0.4.1 | 29/11/26 | @AdrixRyz | docs: agregar todos los puntos del Sprint 3 |
-| 0.4.2 | 30/11/26 | @AdrixRyz | docs: realizaar alineación de la documentación |
+| 0.4.2 | 30/11/26 | @AdrixRyz | docs: realizar alineación de la documentación |
 | 1.0.0 | 01/12/26 | @AdrixRyz | docs: realizar correciones finales para el TB2 |
 
 # Project Report Collaboration Insights
@@ -101,6 +101,7 @@
 **TB2**
 
 *Report Insights TB2*
+
 ![Report Insights TB2](../assets/images/others/report-insights-tb2.png)
 
 # Contenido

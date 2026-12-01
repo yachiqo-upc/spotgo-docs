@@ -30,7 +30,7 @@
 
 ### 4.3.2. Registro de Entrevistas
 
-**Validation Interviews Link:** [Ver videos de las entrevistas](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQC8v8oQSdNNSoOjYpeD_38RAamfsPYGR9S9tKd3PxdhJ7k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=UP8SeQ)
+**Validation Interviews Link:** [https://youtu.be/kWX9GiAq3sg](https://youtu.be/kWX9GiAq3sg)
 
 **Primer Segmento Objetivo (Administradores de estacionamientos)**
 
@@ -96,10 +96,55 @@
 | Screenshot: | ![Entrevista S2 3](../assets/images/interviews/validation/entrevista-2-3.png) |
 | --- | --- |
 | Inicia: | 1:09:36 |
-| Duración: |  |
-| Nombre completo: |  |
-| Edad: |  |
-| Distrito: |  |
-| Resumen: |  |
+| Duración: | 12:12 |
+| Nombre completo: | Paul Espinoza |
+| Edad: | 26 años |
+| Distrito: | Independencia |
+| Resumen: | Paul comenta que la tarjeta resaltada le permite identificar el estacionamiento seleccionado en el mapa y que le serviría ver cuándo se actualizaron el precio y la disponibilidad. Las etiquetas le resultan claras en general, aunque sugiere explicar qué significa «EV». Durante la reserva, espera poder corregir el vehículo, la fecha o la duración sin perder los demás datos. Antes de pagar, prefiere revisar el vehículo, el horario y el total en una sola pantalla. Considera sencillo el recorrido hasta obtener el QR y sugiere seleccionar automáticamente el vehículo cuando solo tiene uno registrado. También recomienda destacar el precio junto al botón «Continuar», mostrar avisos que expliquen cómo resolver un error y ofrecer ayuda desde el perfil o la pantalla de pago. |
 
 ### 4.3.3. Evaluaciones según heurísticas
+
+**UX Heuristics & Principles Evaluation**
+
+- **Carrera y curso:** Ingeniería de Software, 1ACC0238 Aplicaciones para Dispositivos Móviles.
+- **NRC y docente:** 13984, David Gerardo Quevedo Velasco.
+- **Equipo evaluador:** Yachiqo.
+- **Participantes:** Tres administradores de estacionamientos y tres conductores identificados en la sección Validation Interviews.
+- **Aplicaciones:** SpotGo Driver Android App y SpotGo Parking Admin Flutter App.
+- **Tareas evaluadas:** Consulta de zonas, revisión de disponibilidad, reserva y pago en Driver. Consulta de ocupación y alertas, configuración de zonas y gestión de invitados en Parking Admin.
+- **Alcance de los hallazgos:** Los resultados de esta evaluación procedieron de las entrevistas de los dos segmentos. No se evaluó el panel SuperAdmin con estos participantes.
+
+**Escala de severidad aplicada**
+
+| Nivel | Interpretación |
+| --- | --- |
+| 1 | Problema superficial, fácil de superar. |
+| 2 | Problema menor que dificulta la tarea sin impedir completarla. |
+| 3 | Problema mayor que requiere atención prioritaria. |
+| 4 | Problema crítico que impide continuar el recorrido. |
+
+**Tabla resumen**
+
+| # | Problema observado o necesidad reportada | Severidad asignada | Heurística o principio |
+| --- | --- | --- | --- |
+| 1 | Los administradores pidieron mayor claridad sobre la vigencia de la ocupación y el estado de los sensores. | 3 | Usabilidad · Visibilidad del estado del sistema. |
+| 2 | Conductores reportaron dificultad para encontrar una opción de ayuda en los recorridos revisados. | 2 | Arquitectura de información · Facilidad para encontrar información. |
+| 3 | La abreviatura EV requirió una explicación para parte de los conductores. | 1 | Diseño inclusivo · Lenguaje comprensible para distintas personas usuarias. |
+
+**Problema 1. Vigencia y confiabilidad de la ocupación**
+
+- **Evidencia.** Los tres administradores solicitaron información sobre la última actualización. También mencionaron la necesidad de distinguir fallas de sensores o de comunicación. La figura 148 muestra el panel revisado.
+- **Impacto.** La incertidumbre sobre la vigencia de la lectura puede afectar decisiones operativas de admisión de vehículos.
+- **Recomendación.** Mostrar cuándo se obtuvo la última lectura, señalar datos desactualizados y distinguir la falta de comunicación de una plaza disponible.
+
+**Problema 2. Acceso a ayuda desde el recorrido de Driver**
+
+- **Evidencia.** Alberto y Óscar indicaron que no encontraron una sección de ayuda. Paul sugirió ubicarla en Perfil o en la pantalla de pago.
+- **Impacto.** El usuario puede completar el recorrido habitual, pero tiene menos orientación cuando surge una duda o un error.
+- **Recomendación.** Ofrecer acceso contextual a preguntas frecuentes o soporte desde Perfil y desde los pasos de reserva y pago.
+
+**Problema 3. Comprensión de la abreviatura EV**
+
+- **Evidencia.** Alberto y Paul destacaron que EV era menos familiar que las demás etiquetas. La figura 144 muestra el flujo de exploración de zonas.
+- **Impacto.** La abreviatura puede dificultar la interpretación de un atributo sin bloquear la selección de la zona.
+- **Recomendación.** Acompañar el icono con una etiqueta explícita o una explicación breve y accesible.

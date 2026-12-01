@@ -30,7 +30,11 @@ La documentación describe un monolito modular orientado al dominio, organizado 
 - Mapa integrado con MapLibre y OpenStreetMap, navegación externa con Google Maps e integración opcional con Firebase Cloud Messaging.
 - Comunicación con sensores físicos IoT mediante MQTT/HTTP para reportar la ocupación.
 - Landing Page publicada en GitHub Pages y SpotGo Administration Web App desplegada como Static Site en Render.
-- Distribución de las compilaciones de SpotGo Driver Android App y SpotGo Parking Admin Flutter App prevista mediante Firebase App Distribution.
+- Compilaciones de SpotGo Driver Android App y SpotGo Parking Admin Flutter App distribuidas mediante Firebase App Distribution al grupo SpotGo QA.
+
+## Informe del Trabajo Final
+
+El informe del TB2 se organiza por capítulos desde la [portada y el índice](./docs/00-cover.md). El [Sprint 3](./docs/43-sprint-3.md) reúne las evidencias de desarrollo, pruebas, despliegue y distribución.
 
 ## Equipo
 

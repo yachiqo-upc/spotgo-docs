@@ -23,6 +23,5 @@
 | Repositorio del Parking Admin Flutter App | [https://github.com/yachiqo-upc/spotgo-flutter-app](https://github.com/yachiqo-upc/spotgo-flutter-app) |
 | Repositorio del SpotGo Admin Web App | [https://github.com/yachiqo-upc/spotgo-admin-web-app](https://github.com/yachiqo-upc/spotgo-admin-web-app) |
 | Landing Page Desplegada | [https://yachiqo-upc.github.io/spotgo-landing](https://yachiqo-upc.github.io/spotgo-landing) |
-| Backend Desplegado | [https://spotgo-backend.onrender.com/swagger-ui/index.html](https://spotgo-backend.onrender.com/swagger-ui/index.html) |
-| Panel administrativo en Render |  |
-| Driver Android App y Parking Admin Flutter App |  |
+| Backend (Swagger) | [https://spotgo-backend.onrender.com/swagger-ui/index.html](https://spotgo-backend.onrender.com/swagger-ui/index.html) |
+| Admin Web App Desplegado | [https://spotgo-admin-web-app.onrender.com](https://spotgo-admin-web-app.onrender.com) |

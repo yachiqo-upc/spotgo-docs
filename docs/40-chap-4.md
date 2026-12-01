@@ -38,7 +38,7 @@ Se listan a continuación las herramientas utilizadas y previstas a lo largo del
   - **Render:** Plataforma para desplegar el Backend como Web Service y la aplicación web administrativa como Static Site. [Web Services](https://render.com/docs/web-services), [Static Sites](https://render.com/docs/static-sites) y [Docker](https://render.com/docs/docker).
   - **GitHub Pages:** Hosting de la Landing Page estática. [Referencia: GitHub Pages](https://docs.github.com/en/pages)
   - **Git & GitHub:** Control de versiones, colaboración y repositorios de código fuente. [Descarga: Git](https://git-scm.com/downloads) y [Referencia: GitHub](https://docs.github.com/)
-  - **Firebase App Distribution:** Plataforma prevista para distribuir las compilaciones Android de Driver y Parking Admin a los evaluadores. [Referencia: Firebase App Distribution](https://firebase.google.com/docs/app-distribution/)
+  - **Firebase App Distribution:** Plataforma usada para distribuir las compilaciones Android de Driver y Parking Admin a los evaluadores. [Referencia: Firebase App Distribution](https://firebase.google.com/docs/app-distribution/)
 
 #### 4.1.2. Source Code Management
 
@@ -75,7 +75,7 @@ Se establece el uso estricto del idioma **inglés (en_US)** para la denominació
 
 #### 4.1.4. Software Deployment Configuration
 
-La Landing Page se publica en **GitHub Pages**. El Backend, implementado como monolito modular en una única aplicación Spring Boot, se despliega en **Render** como Web Service y se conecta con una única instancia PostgreSQL en **Neon**. La página web administrativa de SpotGo para SuperAdmin se despliega en Render como Static Site y se desarrolla con Angular, TypeScript y Angular Material. Las aplicaciones móviles de Driver y Parking Admin son clientes independientes y sus versiones de prueba se distribuirán mediante **Firebase App Distribution**.
+La Landing Page se publica en **GitHub Pages**. El Backend, implementado como monolito modular en una única aplicación Spring Boot, se despliega en **Render** como Web Service y se conecta con una única instancia PostgreSQL en **Neon**. La página web administrativa de SpotGo para SuperAdmin se despliega en Render como Static Site y se desarrolla con Angular, TypeScript y Angular Material. Las aplicaciones móviles de Driver y Parking Admin son clientes independientes y sus versiones de prueba se distribuyeron mediante **Firebase App Distribution**.
 
 **Landing Page: GitHub Pages**
 
@@ -88,7 +88,7 @@ La Landing Page se publica en **GitHub Pages**. El Backend, implementado como mo
 
 1. Verificar el código de `spotgo-backend` en la rama `develop`. Para validarlo localmente, ejecutar `./mvnw.cmd --batch-mode test` y construir la imagen con `docker build -t spotgo-backend .`. El Dockerfile compila con Java 25 y Spring Boot 4.1.2 y ejecuta el JAR con Java 25 JRE.
 2. Crear o seleccionar la instancia PostgreSQL de Neon que utilizará el Backend y obtener su host, nombre de base, usuario y contraseña. Preparar una URL JDBC con el formato `jdbc:postgresql://<host>/<database>?sslmode=require`; los valores reales se configuran como variables del servicio.
-3. En Render, crear o seleccionar el Web Service conectado al repositorio `yachiqo-upc/spotgo-backend` y a la rama `develop`. Render no ofrece un runtime nativo para Java; el servicio debe ejecutarse con una imagen Docker de Java 25 LTS, construida desde un Dockerfile o publicada previamente en un registro. Consultar la [guía oficial de Docker en Render](https://render.com/docs/docker).
+3. En Render, crear o seleccionar el Web Service conectado al repositorio `yachiqo-upc/spotgo-backend`. Los cambios de cierre están integrados en `main`. Confirmar en Render la rama y el commit que se desplegarán. Render no ofrece un runtime nativo para Java; el servicio debe ejecutarse con una imagen Docker de Java 25 LTS, construida desde un Dockerfile o publicada previamente en un registro. Consultar la [guía oficial de Docker en Render](https://render.com/docs/docker).
 4. Configurar en **Environment** las variables necesarias para una base vacía. Render administra las variables y secretos desde el panel del servicio, y los aplica al próximo despliegue ([documentación](https://render.com/docs/configure-environment-variables)):
 
 | Variable | Configuración o propósito |
@@ -99,8 +99,8 @@ La Landing Page se publica en **GitHub Pages**. El Backend, implementado como mo
 | `SPRING_DATASOURCE_PASSWORD` | Contraseña del usuario, configurada como secreto. |
 | `JWT_SECRET` | Secreto de firma de los tokens de SpotGo, configurado como secreto. |
 | `DEMO_ACCOUNT_PASSWORD` | Contraseña secreta compartida por las cuentas demo cargadas desde `db.json`; debe mantenerse configurada mientras el seeder esté habilitado. |
-| `SUPERADMIN_BOOTSTRAP_EMAIL` | Correo inicial de `SUPER_ADMIN`; obligatorio mientras la base no tenga ninguno. |
-| `SUPERADMIN_BOOTSTRAP_PASSWORD` | Contraseña inicial de `SUPER_ADMIN`, configurada como secreto y solo necesaria para crear la primera cuenta. Debe tener al menos 8 caracteres con mayúscula, minúscula, número y símbolo. |
+| `SUPERADMIN_BOOTSTRAP_EMAIL` | Correo de `SUPER_ADMIN` para recrear la cuenta después de cada reinicio académico. Debe ser distinto de los correos del seed. |
+| `SUPERADMIN_BOOTSTRAP_PASSWORD` | Contraseña de `SUPER_ADMIN`, configurada como secreto y necesaria después de cada reinicio académico. Debe tener al menos 8 caracteres con mayúscula, minúscula, número y símbolo. |
 
 Variables opcionales:
 
@@ -114,7 +114,8 @@ Variables opcionales:
 | `GOOGLE_CLIENT_ID` | ID del cliente OAuth Web que la app Driver usa como audiencia de su token de Google. |
 | `EVIDENCE_STORAGE_DIRECTORY` | Directorio de imágenes de evidencia. `/tmp/spotgo-evidence` es temporal y no desactiva las cargas; los archivos se pierden al reemplazar o reiniciar la instancia. |
 | `MONITORING_MINIMUM_QUALITY` | Calidad mínima del sensor, de 0 a 100; valor predeterminado 80. |
-| `MONITORING_FRESHNESS_SECONDS` | Antigüedad máxima de lectura en segundos; valor predeterminado 300. |
+| `MONITORING_FRESHNESS_SECONDS` | Antigüedad máxima de lectura en segundos, con valor predeterminado de 300. |
+| `APP_MONITORING_SIMULATOR_ENABLED` | Habilita las lecturas simuladas para Parking Sol y Miraflores Parking en la entrega académica. Valor predeterminado `true`. |
 | `FCM_ENABLED` | `true` para activar notificaciones push con Firebase Cloud Messaging; por defecto es `false`. |
 | `FCM_PROJECT_ID` | ID del proyecto Firebase; obligatorio cuando FCM está habilitado. |
 | `FCM_SERVICE_ACCOUNT_JSON` | JSON de la cuenta de servicio Firebase Admin; configurarlo como secreto en Render cuando FCM esté habilitado. |
@@ -130,11 +131,11 @@ Las variables de integración del cliente Android se leen durante la compilació
 | `FCM_ENABLED`, `FCM_PROJECT_ID`, `FCM_APPLICATION_ID`, `FCM_API_KEY`, `FCM_SENDER_ID` | Configuración de Firebase Installations y FCM del cliente Android. `FCM_ENABLED` se mantiene en `false` hasta habilitar el servicio también en el Backend. |
 | `RECEIPT_EMAIL_ENABLED` | Muestra la acción de enviar el comprobante de reserva por correo. Mantener `false` en compilaciones locales; habilitar solo junto con la variable homónima del Backend y la configuración de Resend en despliegue. |
 
-Configurar `SPOTGO_API_BASE_URL` con la URL base HTTPS de Render en la compilación Android y en los otros clientes. Para pruebas Android locales, utilizar `http://10.0.2.2:8080` si el backend corre con Maven o `http://10.0.2.2:18080` si Docker publica ese puerto. En un dispositivo físico, usar la IP local de la máquina y el puerto publicado. Para el cliente web, configurar su origen en `CORS_ALLOWED_ORIGIN`.
+Driver Android y Parking Admin Flutter usan el origen `https://spotgo-backend.onrender.com`. El panel web usa `https://spotgo-backend.onrender.com/api/v1`. Para pruebas Android locales, utilizar `http://10.0.2.2:8080` si el backend corre con Maven o `http://10.0.2.2:18080` si Docker publica ese puerto. En un dispositivo físico, usar la IP local de la máquina y el puerto publicado. Para el cliente web, configurar su origen en `CORS_ALLOWED_ORIGIN`.
 
 Los precios están fijos en el Backend: Tenant paga S/30 por el uso del app más S/1 por cada Parking Spot registrado; Driver paga S/15 al mes con 10% de descuento sobre el precio final de reservas o S/160 al año con 15%. El proveedor académico predeterminado simula cargos y reembolsos con referencias sintéticas, sin procesador externo ni movimiento de dinero. Render asigna `PORT` automáticamente.
 
-5. En el perfil `production`, Hibernate usa `ddl-auto=update` y `DbSeeder` carga los datos compatibles de `src/main/resources/db.json`. Inserta las filas con sus UUID de fixture y omite las que ya existen; no modifica ni elimina filas existentes. El archivo no incluye un `SUPER_ADMIN`: el bootstrap crea esa cuenta con `SUPERADMIN_BOOTSTRAP_EMAIL` y `SUPERADMIN_BOOTSTRAP_PASSWORD` cuando la base todavía no tiene una. El correo de bootstrap debe ser distinto de los correos demo incluidos en el fixture. Las demás cuentas demo comparten `DEMO_ACCOUNT_PASSWORD`, que debe permanecer configurada para que el servicio arranque. Después del primer inicio satisfactorio se pueden retirar las dos variables de bootstrap; la contraseña demo se conserva. Una base recreada requiere nuevamente las variables de bootstrap. No utilizar `ddl-auto=update` como sustituto de migraciones versionadas si hay datos que deban conservarse.
+5. En el perfil `production` de la entrega académica, Hibernate usa `ddl-auto=create` y recrea las tablas administradas por SpotGo en cada arranque, incluidos los reinicios de Render. `DbSeeder` carga los datos compatibles del `db.json` empaquetado en el JAR. Usar una base de demo en Neon, ya que los datos que se agreguen fuera del seed se pierden al reiniciar. Conservar `DEMO_ACCOUNT_PASSWORD`, `SUPERADMIN_BOOTSTRAP_EMAIL` y `SUPERADMIN_BOOTSTRAP_PASSWORD` como variables de Render. El simulador actualiza la ocupación al arrancar y cada 30 segundos para las dos sedes de demo.
 6. Render construye y ejecuta la imagen desde el Dockerfile del repositorio. El contenedor usa un usuario no privilegiado, escucha en el `PORT` proporcionado por Render y ejecuta el perfil `production`.
 7. Ejecutar el despliegue y revisar los logs de compilación, inicio y conexión PostgreSQL. Render asigna una URL HTTPS al servicio. Comprobar `/v3/api-docs`, `/swagger-ui/index.html` y una operación pública documentada. Las [verificaciones de estado de Render](https://render.com/docs/health-checks) permiten comprobar que el servicio puede recibir tráfico.
 
@@ -146,6 +147,10 @@ El Backend desplegado en Render se conecta a una única instancia PostgreSQL de 
 2. Desde la raíz Android, generar la versión de prueba con `./gradlew.bat :app:assembleDebug`. El APK se obtiene en `app/build/outputs/apk/debug/app-debug.apk`. Para instalarlo en el dispositivo o emulador conectado, ejecutar `./gradlew.bat :app:installDebug`. En Linux/macOS se utiliza `./gradlew`.
 3. Para una entrega release, configurar el almacén de claves, su alias y la firma mediante **Build → Generate Signed Bundle / APK** en Android Studio. Los secretos de firma se mantienen fuera del repositorio. Con la firma configurada, ejecutar `./gradlew.bat :app:assembleRelease` para el APK o `./gradlew.bat :app:bundleRelease` para el AAB; las salidas se conservan en `app/build/outputs/apk/release/` y `app/build/outputs/bundle/release/`, respectivamente.
 4. Instalar el APK y comprobar el inicio, el registro público y la navegación de Driver. El AAB se utiliza para distribución mediante un servicio que genere los APK correspondientes y no se instala directamente en el dispositivo. Estas tareas siguen la documentación de [compilación de Android](https://developer.android.com/build/building-cmdline) y [firma de aplicaciones](https://developer.android.com/studio/publish/app-signing).
+
+Para probar reservas con Driver 1.0.5, desplegar primero en Render el backend que incorpora `GET /api/v1/floor-plans/published-spots` y `GET /api/v1/parking-spots/{spotId}/timeline`. Driver ordena los pisos por nombre y coloca las plazas según las coordenadas del plano publicado. En un piso sin plano publicado, muestra las plazas por código. Tras confirmar una plaza, carga las franjas del día en una sola consulta. La línea horizontal permite elegir inicio y fin en bloques disponibles de 30 minutos, con un máximo de cuatro horas y sin seleccionar un inicio pasado. La edición conserva la plaza y permite cambiar la fecha y el horario.
+
+En **Payments → Recent transactions → See all**, Driver consulta `GET /api/v1/billing-documents/mine` y muestra las boletas y facturas registradas para el conductor autenticado. La aplicación filtra los comprobantes por tipo.
 
 La aplicación Driver permite descargar en el dispositivo un PDF informativo de la reserva pagada. La exportación de Billing Documents también genera una copia PDF local; esos documentos no se emiten ante SUNAT. El envío por correo está limitado al comprobante informativo de una reserva y se habilita únicamente en despliegue con Resend.
 
@@ -161,7 +166,7 @@ La página web administrativa de SpotGo es exclusiva para SuperAdmin y se desarr
 
 **Distribución móvil: Firebase App Distribution**
 
-La distribución de las compilaciones de SpotGo Driver Android App y SpotGo Parking Admin Flutter App a los evaluadores está pendiente. La sección 4.2.3.8 incluye las fichas y capturas de cada versión. Firebase App Distribution permite distribuir compilaciones Android desde la consola, Firebase CLI o Gradle ([documentación](https://firebase.google.com/docs/app-distribution/)).
+Driver Android y Parking Admin Flutter están registrados en el proyecto `spotgo-app`, y App Distribution muestra dos versiones en el grupo SpotGo QA. La sección 4.2.3.8 incluye las fichas y capturas de cada versión. Firebase App Distribution permite distribuir compilaciones Android desde la consola, Firebase CLI o Gradle ([documentación](https://firebase.google.com/docs/app-distribution/)).
 
 **Diagrama C4 de despliegue**
 

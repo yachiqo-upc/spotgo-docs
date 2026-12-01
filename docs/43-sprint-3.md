@@ -1,8 +1,10 @@
 ### 4.2.3. Sprint 3
 
-El Sprint 3 documenta el desarrollo y la integración de SpotGo para el Trabajo Final (TB2). Se consolidaron SpotGo Driver Android App, SpotGo Parking Admin Flutter App y el Backend, y se incorporó SpotGo Administration Web App para SuperAdmin. Como parte de la mejora continua, se rediseñó la Landing Page durante el Sprint 3. La entrega integró los flujos de conductor, operación del estacionamiento y administración de clientes B2B. La distribución de las dos aplicaciones móviles a los evaluadores se realizará mediante Firebase App Distribution. El Product Backlog asignó 12 elementos al sprint, con un total de 42 Story Points.
+El Sprint 3 documenta el desarrollo y la integración de SpotGo para el Trabajo Final (TB2). Se consolidaron SpotGo Driver Android App, SpotGo Parking Admin Flutter App y el Backend, y se incorporó SpotGo Administration Web App para SuperAdmin. Como parte de la mejora continua, se rediseñó la Landing Page durante el Sprint 3. La entrega integró los flujos de conductor, operación del estacionamiento y administración de clientes B2B. Firebase App Distribution reúne las compilaciones móviles para la revisión del grupo SpotGo QA. El Product Backlog asignó 12 elementos al sprint, con un total de 42 Story Points.
 
 #### *4.2.3.1. Sprint Planning 3*
+
+El resumen de planificación se reconstruyó a partir de la revisión del Sprint 2, el backlog y los cambios de desarrollo. La planificación del Sprint 3 concentró el cierre del TB2 en completar Parking Admin Flutter, incorporar el panel SuperAdmin, corregir los flujos de Driver y rediseñar la Landing Page. El equipo distribuyó el trabajo por componente y coordinó los ajustes en los contratos REST, las pruebas por rol y la entrega de ambas aplicaciones mediante Firebase App Distribution.
 
 <table>
   <tr>
@@ -14,15 +16,15 @@ El Sprint 3 documenta el desarrollo y la integración de SpotGo para el Trabajo 
   </tr>
   <tr>
     <td><strong>Date</strong></td>
-    <td></td>
+    <td>2026-11-23 (fecha referencial, previa a las primeras entregas del sprint)</td>
   </tr>
   <tr>
     <td><strong>Time</strong></td>
-    <td></td>
+    <td>6:00 p. m. (hora referencial, según la planificación anterior)</td>
   </tr>
   <tr>
     <td><strong>Location</strong></td>
-    <td></td>
+    <td>Coordinación virtual (modalidad referencial, según la planificación anterior)</td>
   </tr>
   <tr>
     <td><strong>Prepared By</strong></td>
@@ -30,7 +32,7 @@ El Sprint 3 documenta el desarrollo y la integración de SpotGo para el Trabajo 
   </tr>
   <tr>
     <td><strong>Attendees (to planning meeting)</strong></td>
-    <td></td>
+    <td>Equipo registrado para el sprint: Carhuaz Centeno, Briguite Eryka / Contreras Rojas, Cesar Jair / Cotrina Siclla, Sofia Alessandra / Rojas Tello, Nestor Alonso / Ruiz Mideyros, Adrian.</td>
   </tr>
   <tr>
     <td><strong>Sprint 2 Review Summary</strong></td>
@@ -38,14 +40,14 @@ El Sprint 3 documenta el desarrollo y la integración de SpotGo para el Trabajo 
   </tr>
   <tr>
     <td><strong>Sprint 2 Retrospective Summary</strong></td>
-    <td>El trabajo de cierre se concentró en completar los flujos operativos de Flutter, incorporar el panel SuperAdmin y coordinar la integración, las pruebas y la distribución de los clientes.</td>
+    <td>El avance de Flutter y la integración de Driver con el Backend mostraron la necesidad de revisar los recorridos completos por rol. Para el cierre se priorizaron la consistencia de los contratos REST, la validación con compilaciones identificadas y la recopilación de evidencias por repositorio.</td>
   </tr>
   <tr>
     <th colspan="2" align="left">Sprint Goal &amp; User Stories</th>
   </tr>
   <tr>
     <td><strong>Sprint 3 Goal</strong></td>
-    <td>Completar al 100% el alcance previsto para la entrega final, incluido el panel web SuperAdmin, y distribuir las dos aplicaciones móviles mediante Firebase App Distribution. El sprint abarcó US07, US08, US10, US20, US21, US22, US23, US24, US25, US26, TS02 y TS04.</td>
+    <td>Cerrar los flujos del TB2, publicar el rediseño de la Landing Page, incorporar el panel SuperAdmin y distribuir dos compilaciones móviles a los evaluadores. El objetivo se revisó con los despliegues, las suites de prueba y el registro de ambas versiones en Firebase App Distribution. El sprint abarcó US07, US08, US10, US20, US21, US22, US23, US24, US25, US26, TS02 y TS04.</td>
   </tr>
   <tr>
     <td><strong>Sprint 3 Velocity</strong></td>
@@ -130,9 +132,8 @@ El Sprint Backlog reúne las historias de usuario y las historias técnicas del 
 
 **Trello Board Link:** [https://trello.com/invite/b/6aa6e46ebebf57986f7fcd37/ATTIc1ae2804c4145e3b8bfd53325b170b9bFBAEB587/spotgo-trello-board](https://trello.com/invite/b/6aa6e46ebebf57986f7fcd37/ATTIc1ae2804c4145e3b8bfd53325b170b9bFBAEB587/spotgo-trello-board)
 
-*Figura 138 (Trello Board: Sprint Backlog 3)*
-
-![Figura 138](../assets/images/sprint-3/fig-138-trello-sprint-backlog-3.png)
+*Figura 138 (Trello Board: Sprint Backlog 3)*  
+![Trello Board: Sprint Backlog 3](../assets/images/figures/138-s3-trello-sprint-backlog-3.png)
 
 <table>
   <thead>
@@ -202,18 +203,30 @@ La columna **Assigned To** identifica los componentes involucrados en cada histo
 | Cotrina Siclla, Sofia Alessandra | Continuación del desarrollo de SpotGo Parking Admin Flutter App y correcciones menores a SpotGo Driver Android App. |
 | Contreras Rojas, Cesar Jair | Desarrollo de SpotGo Administration Web App y correcciones menores a SpotGo Parking Admin Flutter App. |
 | Rojas Tello, Nestor Alonso | Correcciones mayores a SpotGo Driver Android App y correcciones menores a SpotGo Parking Admin Flutter App. |
-| Ruiz Mideyros, Adrian | Correcciones generales en los cinco repositorios del producto y distribución de Driver Android y Parking Admin Flutter mediante Firebase App Distribution. La distribución está pendiente. |
+| Ruiz Mideyros, Adrian | Correcciones generales en los cinco repositorios del producto y distribución de Driver Android y Parking Admin Flutter mediante Firebase App Distribution. La evidencia del grupo de evaluadores se presenta en la sección 4.2.3.8. |
 
 #### *4.2.3.4. Development Evidence for Sprint Review*
 
 | Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
 | --- | --- | --- | --- | --- |
-| [SpotGo Landing Page](https://github.com/yachiqo-upc/spotgo-landing) | `main` | [`66ea98b`](https://github.com/yachiqo-upc/spotgo-landing/commit/66ea98b234cc68d73614c8c11ff927700d747ad8) | `feat: update SpotGo landing page` | 2026-11-24 |
-| [SpotGo Driver Android App](https://github.com/yachiqo-upc/spotgo-android-app) | `main` | [`b9518a9`](https://github.com/yachiqo-upc/spotgo-android-app/commit/b9518a97822644ed6a76976b696e648199bd019c) | `feat: add terms and conditions to registration` | 2026-11-27 |
+| [spotgo-backend](https://github.com/yachiqo-upc/spotgo-backend) | `main` | [`4cc8f83`](https://github.com/yachiqo-upc/spotgo-backend/commit/4cc8f831ae6566d8824329d541caadbb2a97c73a) | `feat: extend parking operations, billing, and audit history` | 2026-11-28 |
+| [spotgo-backend](https://github.com/yachiqo-upc/spotgo-backend) | `main` | [`99f2d64`](https://github.com/yachiqo-upc/spotgo-backend/commit/99f2d6470fb73c6045f46020a2c7c1c545ce77d6) | `feat: validate zone lifecycle and manage parking contact and billing data` | 2026-11-30 |
+| [spotgo-backend](https://github.com/yachiqo-upc/spotgo-backend) | `main` | [`3f3788e`](https://github.com/yachiqo-upc/spotgo-backend/commit/3f3788e76902ecb5eba203b7f0417cff34128049) | `feat(platform): extend administration and billing capabilities` | 2026-11-30 |
+| [spotgo-android-app](https://github.com/yachiqo-upc/spotgo-android-app) | `main` | [`b9518a9`](https://github.com/yachiqo-upc/spotgo-android-app/commit/b9518a97822644ed6a76976b696e648199bd019c) | `feat: add terms and conditions to registration` | 2026-11-27 |
+| [spotgo-android-app](https://github.com/yachiqo-upc/spotgo-android-app) | `main` | [`93456b0`](https://github.com/yachiqo-upc/spotgo-android-app/commit/93456b0df0f79ebf9facf6d339f71e82e1cf3a45) | `feat: add driver problem reporting` | 2026-11-28 |
+| [spotgo-android-app](https://github.com/yachiqo-upc/spotgo-android-app) | `main` | [`4e4aa6a`](https://github.com/yachiqo-upc/spotgo-android-app/commit/4e4aa6a60afe4f79ab54e5d400aaca0e2d92273b) | `feat(app): update auth, driver profile, and payment screens` | 2026-11-28 |
+| [spotgo-flutter-app](https://github.com/yachiqo-upc/spotgo-flutter-app) | `main` | [`5ef4048`](https://github.com/yachiqo-upc/spotgo-flutter-app/commit/5ef404818565d26ca68a286519f071493869deec) | `feat(parking-admin): connect Flutter app to SpotGo API` | 2026-11-25 |
+| [spotgo-flutter-app](https://github.com/yachiqo-upc/spotgo-flutter-app) | `main` | [`dec2639`](https://github.com/yachiqo-upc/spotgo-flutter-app/commit/dec2639f5deffdcc7161a4b79a3f063ea967efed) | `feat(reports): add occupancy reports screen with PDF export` | 2026-11-30 |
+| [spotgo-flutter-app](https://github.com/yachiqo-upc/spotgo-flutter-app) | `main` | [`308d710`](https://github.com/yachiqo-upc/spotgo-flutter-app/commit/308d7102f6dcdd70fe3e0049c295afdb4a3b7e99) | `feat: improve parking admin workflows and connect to Render` | 2026-12-01 |
+| [spotgo-flutter-app](https://github.com/yachiqo-upc/spotgo-flutter-app) | `main` | [`760d26d`](https://github.com/yachiqo-upc/spotgo-flutter-app/commit/760d26d22275c16b00d665e05be147cb6e7b855c) | `feat: ui improvements` | 2026-12-01 |
+| [spotgo-admin-web-app](https://github.com/yachiqo-upc/spotgo-admin-web-app) | `main` | [`2017f36`](https://github.com/yachiqo-upc/spotgo-admin-web-app/commit/2017f36b0149667ae597a15b678ef4a398dba7a3) | `feat(scaffolding): Angular 20 app shell with Material theme, routing and mock API core` | 2026-11-27 |
+| [spotgo-admin-web-app](https://github.com/yachiqo-upc/spotgo-admin-web-app) | `main` | [`e83b41b`](https://github.com/yachiqo-upc/spotgo-admin-web-app/commit/e83b41bee451d4bc1d3dc863c7b2077e6b5a3a1b) | `feat(tenants): tenant list, detail, edit and onboarding wizard (US14)` | 2026-11-27 |
+| [spotgo-admin-web-app](https://github.com/yachiqo-upc/spotgo-admin-web-app) | `main` | [`ad7aa4f`](https://github.com/yachiqo-upc/spotgo-admin-web-app/commit/ad7aa4feb72546ecd89a7614746f7e3c6dabad11) | `feat(accounts): account administration, role assignment and audit log (US15)` | 2026-11-27 |
+| [spotgo-admin-web-app](https://github.com/yachiqo-upc/spotgo-admin-web-app) | `main` | [`6e63ffa`](https://github.com/yachiqo-upc/spotgo-admin-web-app/commit/6e63ffaac07c1059ba757bdd88d59751d7853786) | `feat(admin): integrate platform management workflows` | 2026-11-30 |
 
 #### *4.2.3.5. Testing Suite Evidence for Sprint Review*
 
-La matriz de revisión de cierre cubre las reglas del Backend, los flujos de cada cliente y la integración por rol.
+La matriz de revisión de cierre cubre las reglas del Backend, los flujos de cada cliente y la integración por rol. Driver Android pasó 101 pruebas unitarias y lint sin errores. Parking Admin Flutter pasó 33 pruebas y el análisis estático. Admin Web aprobó las 59 pruebas de la suite ejecutada con `npm run test:ci` en Microsoft Edge en modo headless. En PostgreSQL local con el perfil `production`, Driver consultó 48 plazas reservables en Parking Sol y 6 en Miraflores Parking con lecturas simuladas. La verificación de las compilaciones en dispositivos de los evaluadores sigue pendiente.
 
 | Componente | Escenario de revisión | Resultado esperado |
 | --- | --- | --- |
@@ -223,25 +236,20 @@ La matriz de revisión de cierre cubre las reglas del Backend, los flujos de cad
 | Administration Web App | Acceder como SuperAdmin, registrar una empresa y habilitar la cuenta Parking Admin. | El estado de la cuenta registrada se actualiza en el panel y el acceso queda sujeto al rol autorizado. |
 | Landing Page | Cambiar de idioma, reproducir el video y revisar la vista móvil. | Se conserva el idioma seleccionado durante la navegación y el reproductor se mantiene utilizable en ambas vistas. |
 
-*Figura 139 (Backend Test Evidence)*
+*Figura 139 (Backend Test Evidence)*  
+![Backend Test Evidence](../assets/images/figures/139-s3-backend-test-evidence.png)
 
-![Figura 139](../assets/images/sprint-3/fig-139-backend-test-evidence.png)
+*Figura 140 (SpotGo Driver Android App Test Evidence)*  
+![SpotGo Driver Android App Test Evidence](../assets/images/figures/140-s3-driver-android-test-evidence.png)
 
-*Figura 140 (SpotGo Driver Android App Test Evidence)*
+*Figura 141 (SpotGo Parking Admin Flutter App Test Evidence)*  
+![SpotGo Parking Admin Flutter App Test Evidence](../assets/images/figures/141-s3-parking-admin-flutter-test-evidence.png)
 
-![Figura 140](../assets/images/sprint-3/fig-140-driver-android-test-evidence.png)
+*Figura 142 (SpotGo Administration Web App Test Evidence)*  
+![SpotGo Administration Web App Test Evidence](../assets/images/figures/142-s3-administration-web-test-evidence.png)
 
-*Figura 141 (SpotGo Parking Admin Flutter App Test Evidence)*
-
-![Figura 141](../assets/images/sprint-3/fig-141-parking-admin-flutter-test-evidence.png)
-
-*Figura 142 (SpotGo Administration Web App Test Evidence)*
-
-![Figura 142](../assets/images/sprint-3/fig-142-administration-web-test-evidence.png)
-
-*Figura 143 (Landing Page Validation: Mobile View in English with Video Playback)*
-
-![Figura 143](../assets/images/sprint-3/fig-143-landing-page-validation-evidence.png)
+*Figura 143 (Landing Page Validation: Mobile View in English with Video Playback)*  
+![Landing Page Validation: Mobile View in English with Video Playback](../assets/images/figures/143-s3-landing-page-validation-evidence.png)
 
 #### *4.2.3.6. Execution Evidence for Sprint Review*
 
@@ -249,61 +257,61 @@ La matriz de revisión de cierre cubre las reglas del Backend, los flujos de cad
 
 El conductor consultó las zonas cercanas en el mapa integrado con MapLibre y OpenStreetMap, revisó la ficha de una zona y abrió la ruta en Google Maps. Desde su cuenta consultó los planes de suscripción y el comprobante de una operación. La aplicación incorporó textos en inglés y español latinoamericano, etiquetas accesibles y actualización de datos de consulta al recuperar la conexión.
 
-*Figura 144 (SpotGo Driver Android App: Nearby Zones and Navigation)*
+*Figura 144 (SpotGo Driver Android App: Nearby Zones and Navigation)*  
+![SpotGo Driver Android App: Nearby Zones and Navigation](../assets/images/figures/144-s3-driver-nearby-zones-navigation.png)
 
-![Figura 144](../assets/images/sprint-3/fig-144-driver-nearby-zones-navigation.png)
+*Figura 145 (SpotGo Driver Android App: Subscriptions and Receipts)*  
+![SpotGo Driver Android App: Subscriptions and Receipts](../assets/images/figures/145-s3-driver-subscriptions-receipts.png)
 
-*Figura 145 (SpotGo Driver Android App: Subscriptions and Receipts)*
+*Figura 146 (SpotGo Driver Android App: Language and Accessibility)*  
+![SpotGo Driver Android App: Language and Accessibility](../assets/images/figures/146-s3-driver-language-accessibility.png)
 
-![Figura 145](../assets/images/sprint-3/fig-145-driver-subscriptions-receipts.png)
-
-*Figura 146 (SpotGo Driver Android App: Language and Accessibility)*
-
-![Figura 146](../assets/images/sprint-3/fig-146-driver-language-accessibility.png)
-
-*Figura 147 (SpotGo Driver Android App: Local Data Synchronization)*
-
-![Figura 147](../assets/images/sprint-3/fig-147-driver-local-data-sync.png)
+*Figura 147 (SpotGo Driver Android App: Local Data Synchronization)*  
+![SpotGo Driver Android App: Local Data Synchronization](../assets/images/figures/147-s3-driver-local-data-sync.png)
 
 Durante el Sprint 3 también se integró la consulta de los términos y condiciones desde el registro de Driver Android. La captura muestra el documento abierto dentro de la aplicación.
 
-*Figura 147A (SpotGo Driver Android App: Terms and Conditions from Sign Up)*
-
-<img src="../assets/images/sprint-3/fig-147a-driver-sign-up-terms.png" alt="Figura 147A" width="450" style="width: 450px; max-width: 100%; height: auto;">
+*Figura 147A (SpotGo Driver Android App: Terms and Conditions from Sign Up)*  
+![SpotGo Driver Android App: Terms and Conditions from Sign Up](../assets/images/figures/147a-s3-driver-sign-up-terms.png)
 
 **SpotGo Parking Admin Flutter App**
 
 El administrador consultó los indicadores de su estacionamiento y revisó la ocupación y las alertas por zona. Generó un reporte para el periodo seleccionado y consultó la facturación del cliente empresarial. El registro y el cierre de sesiones de invitados se mantuvieron dentro del flujo operativo del estacionamiento.
 
-*Figura 148 (SpotGo Parking Admin Flutter App: Operational Dashboard)*
+*Figura 148 (SpotGo Parking Admin Flutter App: Operational Dashboard)*  
+![SpotGo Parking Admin Flutter App: Operational Dashboard](../assets/images/figures/148-s3-parking-admin-operational-dashboard.png)
 
-![Figura 148](../assets/images/sprint-3/fig-148-parking-admin-operational-dashboard.png)
+*Figura 149 (SpotGo Parking Admin Flutter App: Occupancy Reports)*  
+![SpotGo Parking Admin Flutter App: Occupancy Reports](../assets/images/figures/149-s3-parking-admin-occupancy-reports.png)
 
-*Figura 149 (SpotGo Parking Admin Flutter App: Occupancy Reports)*
+*Figura 150 (SpotGo Parking Admin Flutter App: B2B Billing)*  
+![SpotGo Parking Admin Flutter App: B2B Billing](../assets/images/figures/150-s3-parking-admin-b2b-billing.png)
 
-![Figura 149](../assets/images/sprint-3/fig-149-parking-admin-occupancy-reports.png)
-
-*Figura 150 (SpotGo Parking Admin Flutter App: B2B Billing)*
-
-![Figura 150](../assets/images/sprint-3/fig-150-parking-admin-b2b-billing.png)
+**Video de demostración:** [SpotGo Parking Admin Flutter App](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e177_upc_edu_pe/IQBgikRrq-IyS4gPa2h066CzAXuZTYEqAkbVk5Lv63W4UsM?e=4CuHbd)
 
 **SpotGo Administration Web App**
 
-SuperAdmin registró un cliente empresarial y su cuenta Parking Admin desde el panel de administración. La habilitación de la cuenta completó el flujo de incorporación para que el administrador accediera al estacionamiento asignado.
+El panel permite a SuperAdmin registrar un cliente empresarial y crear su cuenta Parking Admin. La figura muestra el paso de revisión con los datos de la empresa, el estacionamiento y la cuenta inicial antes de confirmar el alta.
 
-*Figura 151 (SpotGo Administration Web App: B2B Onboarding and Account Activation)*
-
-![Figura 151](../assets/images/sprint-3/fig-151-administration-web-b2b-onboarding.png)
+*Figura 151 (SpotGo Administration Web App: B2B Onboarding Review)*  
+![SpotGo Administration Web App: B2B Onboarding Review](../assets/images/figures/151-s3-administration-web-b2b-onboarding.png)
 
 **Landing Page**
 
-Durante el Sprint 3 se rediseñó la Landing Page como parte de la mejora continua de SpotGo. En la versión rediseñada se integraron el video promocional y el selector para consultar el contenido en español o inglés.
+Durante el Sprint 3 se rediseñó la Landing Page como parte de la mejora continua de SpotGo. El rediseño se publicó en [`66ea98b`](https://github.com/yachiqo-upc/spotgo-landing/commit/66ea98b234cc68d73614c8c11ff927700d747ad8). La [Landing Page anterior](https://yachiqo-upc.github.io/spotgo-old-landing) permanece disponible como referencia. En la versión rediseñada se integraron el video promocional y el selector para consultar el contenido en español o inglés.
 
-*Figura 152 (SpotGo Landing Page: Promotional Video and Language Selector)*
+*Figura 152 (SpotGo Landing Page: Promotional Video and Language Selector)*  
+![SpotGo Landing Page: Promotional Video and Language Selector](../assets/images/figures/152-s3-landing-video-language-selector.png)
 
-![Figura 152](../assets/images/sprint-3/fig-152-landing-video-language-selector.png)
+**Requisitos técnicos de las aplicaciones móviles**
 
-**Preview Demonstration Video Link:**
+| Requisito del Trabajo Final | Implementación y evidencia |
+| --- | --- |
+| Almacenamiento local | Driver guardó la preferencia de idioma en `SharedPreferences` y conservó temporalmente respuestas de consulta en su caché de sesión. Las figuras 146 y 147 muestran los recorridos de idioma y sincronización. |
+| Recurso interno del dispositivo | Driver solicitó permiso de ubicación de Android para usar la posición del dispositivo en el mapa de exploración. El mapa y la consulta de zonas se muestran en la figura 144. |
+| Servicio REST desarrollado por el equipo | Driver y Parking Admin consultaron el Backend de SpotGo para sus operaciones. Las figuras 148 y 149 muestran el panel y los reportes, y la sección 4.2.3.7 documenta los contratos REST relacionados. |
+| Servicio externo de terceros | Driver utilizó cartografía de OpenStreetMap en el mapa de exploración y abrió la navegación externa en Google Maps a partir de la zona seleccionada. La figura 144 registra ese recorrido. |
+| Aprendizaje autónomo | El equipo incorporó MapLibre para mostrar cartografía y marcadores de SpotGo dentro de Driver. La selección permitió mantener la disponibilidad visible en el mapa de la aplicación y abrir Google Maps para la navegación. La figura 144 muestra el resultado de la integración. |
 
 #### *4.2.3.7. Services Documentation Evidence for Sprint Review*
 
@@ -322,94 +330,99 @@ El Backend documentó los contratos REST mediante OpenAPI y Swagger UI. Para rep
 
 El comprobante virtual de una reserva se obtiene en PDF. El contrato de facturación registra y consulta documentos con serie y número proporcionados por el emisor. La evidencia de Swagger corresponde a las operaciones ejecutadas en SpotGo.
 
-*Figura 153 (OpenAPI/Swagger: Occupancy Report Services)*
+*Figura 153 (OpenAPI/Swagger: Occupancy Report Services)*  
+![OpenAPI/Swagger: Occupancy Report Services](../assets/images/figures/153-s3-swagger-occupancy-reports.png)
 
-![Figura 153](../assets/images/sprint-3/fig-153-swagger-occupancy-reports.png)
+*Figura 154 (OpenAPI/Swagger: Subscriptions and Billing Documents)*  
+![OpenAPI/Swagger: Subscriptions and Billing Documents](../assets/images/figures/154-s3-swagger-subscriptions-billing.png)
 
-*Figura 154 (OpenAPI/Swagger: Subscriptions and Billing Documents)*
-
-![Figura 154](../assets/images/sprint-3/fig-154-swagger-subscriptions-billing.png)
-
-*Figura 155 (OpenAPI/Swagger: Floor Plans)*
-
-![Figura 155](../assets/images/sprint-3/fig-155-swagger-floor-plans.png)
+*Figura 155 (OpenAPI/Swagger: Floor Plans)*  
+![OpenAPI/Swagger: Floor Plans](../assets/images/figures/155-s3-swagger-floor-plans.png)
 
 #### *4.2.3.8. Software Deployment Evidence for Sprint Review*
 
-La Landing Page se mantuvo desplegada en GitHub Pages. Durante el Sprint 3 se actualizó el sitio existente con la versión rediseñada. El Backend se desplegó como Web Service en Render mediante Docker con Java 25 LTS y PostgreSQL en Neon. SpotGo Administration Web App se desplegó como Static Site en Render, la misma plataforma que aloja el Backend como Web Service. El panel se conecta a la API por HTTPS. La distribución de Driver Android y Parking Admin Flutter a los evaluadores está pendiente.
+La Landing Page se mantuvo desplegada en GitHub Pages. Durante el Sprint 3 se actualizó el sitio existente con la versión rediseñada. El Backend se desplegó como Web Service en Render mediante Docker con Java 25 LTS y PostgreSQL en Neon. SpotGo Administration Web App se desplegó como Static Site en Render, la misma plataforma que aloja el Backend como Web Service. El panel se conecta a la API por HTTPS. Ambas aplicaciones están registradas en el proyecto `spotgo-app`. Firebase App Distribution muestra dos versiones asociadas al grupo SpotGo QA.
 
 | Componente | Plataforma | Acceso para la revisión |
 | --- | --- | --- |
 | Landing Page | GitHub Pages | [Landing Page de SpotGo](https://yachiqo-upc.github.io/spotgo-landing/) |
 | Backend | Render Web Service | [Swagger UI de SpotGo](https://spotgo-backend.onrender.com/swagger-ui/index.html) |
-| Administration Web App | Render Static Site |  |
-| Driver Android App | Firebase App Distribution | Pendiente de distribución |
-| Parking Admin Flutter App | Firebase App Distribution | Pendiente de distribución |
+| Administration Web App | Render Static Site | [Panel de SpotGo para SuperAdmin](https://spotgo-admin-web-app.onrender.com/) |
+| Driver Android App | Firebase App Distribution | SpotGo QA |
+| Parking Admin Flutter App | Firebase App Distribution | SpotGo QA |
 
 Para reproducir la revisión web, el evaluador abre la URL del Static Site e inicia sesión con el rol SuperAdmin.
 
-*Figura 156 (Sprint 3: Deployment Evidence Landing Page)*
+Los cambios de cierre del Backend y de los clientes Driver Android y Parking Admin Flutter están integrados en `main`. La versión activa del Backend se comprueba en Render y las rutas de facturación B2B y operaciones de plazas se revisan en Swagger.
 
-![Figura 156](../assets/images/sprint-3/fig-156-deployment-landing-page.png)
+| Repositorio | Commit de cierre integrado en `main` |
+| --- | --- |
+| Backend | [`8a521c6`](https://github.com/yachiqo-upc/spotgo-backend/commit/8a521c654d24bf6e9cea37aa6d2c40fe9fc491e1) |
+| Driver Android | [`3e80013`](https://github.com/yachiqo-upc/spotgo-android-app/commit/3e800133e8d8b6fec98f6ecce8f5387d6ce19d49) |
+| Parking Admin Flutter | [`0fecd94`](https://github.com/yachiqo-upc/spotgo-flutter-app/commit/0fecd942a5fee0fd978a53094b2183ffa19a90d4) |
 
-*Figura 157 (Sprint 3: Deployment Evidence Backend)*
+*Figura 156 (Sprint 3: Deployment Evidence Landing Page)*  
+![Sprint 3: Deployment Evidence Landing Page](../assets/images/figures/156-s3-deployment-landing-page.png)
 
-![Figura 157](../assets/images/sprint-3/fig-157-deployment-backend.png)
+Las capturas de Render del 1 de diciembre de 2026 muestran como activos el Backend en el commit `5cd3f52` y Admin Web en `c88f569`.
 
-*Figura 158 (Sprint 3: Deployment Evidence Administration Web App)*
+*Figura 157 (Sprint 3: Deployment Evidence Backend)*  
+![Sprint 3: Deployment Evidence Backend](../assets/images/figures/157-s3-deployment-backend.png)
 
-![Figura 158](../assets/images/sprint-3/fig-158-deployment-administration-web.png)
+*Figura 158 (Sprint 3: Deployment Evidence Administration Web App)*  
+![Sprint 3: Deployment Evidence Administration Web App](../assets/images/figures/158-s3-deployment-administration-web.png)
 
 **Distribución móvil mediante Firebase App Distribution**
 
 | Dato de la versión | SpotGo Driver Android App | SpotGo Parking Admin Flutter App |
 | --- | --- | --- |
-| Proyecto de Firebase |  |  |
-| Paquete Android del APK | `com.yachiqo.spotgo` |  |
-| Versión visible (`versionName`) |  |  |
-| Número de compilación (`versionCode`) |  |  |
-| Nombre del APK firmado |  |  |
-| Fecha y hora de distribución (Perú) |  |  |
-| Grupo de evaluadores |  |  |
-| Notas de la versión |  |  |
+| Versión en el repositorio (`main`) | `1.0.5+6` | `1.0.3+4` |
+| Proyecto de Firebase | `spotgo-app` | `spotgo-app` |
+| Paquete Android del APK | `com.yachiqo.spotgo` | `com.yachiqo.spotgo_flutter` |
+| Versión distribuida (`versionName`) | `1.0.5` | `1.0.3` |
+| Número de compilación (`versionCode`) | `6` | `4` |
+| Fecha y hora registradas en Firebase (Perú, UTC−5) | 1 de diciembre de 2026, 12:27:34 p. m. | 1 de diciembre de 2026, 12:32:35 p. m. |
+| Grupo de evaluadores | SpotGo QA | SpotGo QA |
+| Notas de la versión | Mapas centrados en los estacionamientos, selección de plaza en el plano publicado, horarios de reserva por plaza, reportes en pantalla propia, historial de comprobantes y selector de idioma renovado. | Reportes por zona y periodo, reintento al recuperar la conexión y mejoras en planos, personal y facturación B2B. |
 | Enlace de la versión para evaluadores |  |  |
-| Estado de distribución | Pendiente | Pendiente |
-| Verificación de instalación y acceso | Por registrar dispositivo, versión de Android y resultado | Por registrar dispositivo, versión de Android y resultado |
+| Estado de distribución | Publicada en App Distribution | Publicada en App Distribution |
+| Invitaciones enviadas | 2 | 2 |
+| Invitaciones aceptadas / descargas al momento de la captura | 0 / 0 | 0 / 0 |
+| Verificación de instalación y acceso | APK 1.0.5 probado en un teléfono físico contra Render. Se verificó el plano y la carga de horarios de reserva. |  |
 
 1. Generar un APK firmado por aplicación y comprobar que el paquete coincida con el registrado en Firebase.
 2. En Firebase Console, abrir **App Distribution → Releases**, seleccionar la aplicación correspondiente y cargar su APK. Agregar los evaluadores o su grupo y las notas de la versión. Pulsar **Distribute** y copiar el enlace de la versión para evaluadores.
-3. Abrir la invitación en un equipo Android con una cuenta autorizada e instalar la compilación. En Driver, comprobar el inicio de sesión y la consulta de zonas. En Parking Admin, comprobar el inicio de sesión y la carga del panel del estacionamiento. Registrar el resultado junto con la versión instalada.
+3. Abrir la invitación en un equipo Android con una cuenta autorizada e instalar la compilación. En Driver, comprobar el inicio de sesión, el plano del piso, la selección de plaza y la carga de sus horarios. En Parking Admin, comprobar el inicio de sesión y la carga del panel del estacionamiento. Registrar el resultado junto con la versión instalada.
 
 [Guía oficial de distribución de APK desde Firebase Console](https://firebase.google.com/docs/app-distribution/android/distribute-console)
 
-*Figura 159 (Sprint 3: Firebase App Distribution Driver Android App)*
+*Figura 159 (Sprint 3: aplicaciones Driver y Parking Admin registradas en Firebase)*  
+![Sprint 3: aplicaciones Driver y Parking Admin registradas en Firebase](../assets/images/figures/159-s3-firebase-apps.png)
 
-![Figura 159](../assets/images/sprint-3/fig-159-firebase-driver-android.png)
+*Figura 160 (Sprint 3: grupo SpotGo QA en Firebase App Distribution)*  
+![Sprint 3: grupo SpotGo QA en Firebase App Distribution](../assets/images/figures/160-s3-firebase-spotgo-qa.png)
 
-*Figura 160 (Sprint 3: Firebase App Distribution Parking Admin Flutter App)*
+*Figura 160A (Sprint 3: distribución de SpotGo Driver 1.0.5, compilación 6)*  
+![Sprint 3: distribución de SpotGo Driver 1.0.5, compilación 6](../assets/images/figures/160a-s3-firebase-driver-release.png)
 
-![Figura 160](../assets/images/sprint-3/fig-160-firebase-parking-admin-flutter.png)
+*Figura 160B (Sprint 3: distribución de SpotGo Parking Admin 1.0.3, compilación 4)*  
+![Sprint 3: distribución de SpotGo Parking Admin 1.0.3, compilación 4](../assets/images/figures/160b-s3-firebase-parking-admin-release.png)
 
 #### *4.2.3.9. Team Collaboration Insights during Sprint*
 
-La colaboración de cierre abarcó los cinco repositorios del producto. El trabajo se organizó alrededor del rediseño de la Landing Page, el desarrollo de las aplicaciones Flutter y web administrativa, las correcciones de Android y los ajustes generales en los repositorios. Las capturas de GitHub Insights usan el mismo periodo del Sprint 3 para que se pueda revisar la actividad de cada repositorio.
+La colaboración de cierre abarcó los cinco repositorios del producto. El trabajo se organizó alrededor del rediseño de la Landing Page, el desarrollo de las aplicaciones Flutter y web administrativa, las correcciones de Android y los ajustes generales en los repositorios. Las capturas de GitHub Insights muestran la actividad de los repositorios durante el periodo de cierre.
 
-*Figura 161 (Sprint 3: Insights SpotGo Landing Page)*
+*Figura 161 (Sprint 3: Insights SpotGo Landing Page)*  
+![Sprint 3: Insights SpotGo Landing Page](../assets/images/figures/161-s3-insights-landing-page.png)
 
-![Figura 161](../assets/images/sprint-3/fig-161-insights-landing-page.png)
+*Figura 162 (Sprint 3: Insights SpotGo Backend)*  
+![Sprint 3: Insights SpotGo Backend](../assets/images/figures/162-s3-insights-backend.png)
 
-*Figura 162 (Sprint 3: Insights SpotGo Backend)*
+*Figura 163 (Sprint 3: Insights SpotGo Driver Android App)*  
+![Sprint 3: Insights SpotGo Driver Android App](../assets/images/figures/163-s3-insights-driver-android.png)
 
-![Figura 162](../assets/images/sprint-3/fig-162-insights-backend.png)
+*Figura 164 (Sprint 3: Insights SpotGo Parking Admin Flutter App)*  
+![Sprint 3: Insights SpotGo Parking Admin Flutter App](../assets/images/figures/164-s3-insights-parking-admin-flutter.png)
 
-*Figura 163 (Sprint 3: Insights SpotGo Driver Android App)*
-
-![Figura 163](../assets/images/sprint-3/fig-163-insights-driver-android.png)
-
-*Figura 164 (Sprint 3: Insights SpotGo Parking Admin Flutter App)*
-
-![Figura 164](../assets/images/sprint-3/fig-164-insights-parking-admin-flutter.png)
-
-*Figura 165 (Sprint 3: Insights SpotGo Administration Web App)*
-
-![Figura 165](../assets/images/sprint-3/fig-165-insights-administration-web.png)
+*Figura 165 (Sprint 3: Insights SpotGo Administration Web App)*  
+![Sprint 3: Insights SpotGo Administration Web App](../assets/images/figures/165-s3-insights-administration-web.png)
