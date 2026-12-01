@@ -208,6 +208,8 @@ La columna **Assigned To** identifica los componentes involucrados en cada histo
 
 | Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
 | --- | --- | --- | --- | --- |
+| [SpotGo Landing Page](https://github.com/yachiqo-upc/spotgo-landing) | `main` | [`66ea98b`](https://github.com/yachiqo-upc/spotgo-landing/commit/66ea98b234cc68d73614c8c11ff927700d747ad8) | `feat: update SpotGo landing page` | 2026-11-24 |
+| [SpotGo Driver Android App](https://github.com/yachiqo-upc/spotgo-android-app) | `main` | [`b9518a9`](https://github.com/yachiqo-upc/spotgo-android-app/commit/b9518a97822644ed6a76976b696e648199bd019c) | `feat: add terms and conditions to registration` | 2026-11-27 |
 
 #### *4.2.3.5. Testing Suite Evidence for Sprint Review*
 
@@ -237,7 +239,7 @@ La matriz de revisión de cierre cubre las reglas del Backend, los flujos de cad
 
 ![Figura 142](../assets/images/sprint-3/fig-142-administration-web-test-evidence.png)
 
-*Figura 143 (Landing Page Validation Evidence)*
+*Figura 143 (Landing Page Validation: Mobile View in English with Video Playback)*
 
 ![Figura 143](../assets/images/sprint-3/fig-143-landing-page-validation-evidence.png)
 
@@ -262,6 +264,12 @@ El conductor consultó las zonas cercanas en el mapa integrado con MapLibre y Op
 *Figura 147 (SpotGo Driver Android App: Local Data Synchronization)*
 
 ![Figura 147](../assets/images/sprint-3/fig-147-driver-local-data-sync.png)
+
+Durante el Sprint 3 también se integró la consulta de los términos y condiciones desde el registro de Driver Android. La captura muestra el documento abierto dentro de la aplicación.
+
+*Figura 147A (SpotGo Driver Android App: Terms and Conditions from Sign Up)*
+
+![Figura 147A](../assets/images/sprint-3/fig-147a-driver-sign-up-terms.png)
 
 **SpotGo Parking Admin Flutter App**
 
