@@ -132,7 +132,7 @@ El Sprint Backlog reúne las historias de usuario y las historias técnicas del 
 
 *Figura 138 (Trello Board: Sprint Backlog 3)*
 
-![Figura 138](assets/images/sprint-3/fig-138-trello-sprint-backlog-3.png)
+![Figura 138](../assets/images/sprint-3/fig-138-trello-sprint-backlog-3.png)
 
 <table>
   <thead>
@@ -223,23 +223,23 @@ La matriz de revisión de cierre cubre las reglas del Backend, los flujos de cad
 
 *Figura 139 (Backend Test Evidence)*
 
-![Figura 139](assets/images/sprint-3/fig-139-backend-test-evidence.png)
+![Figura 139](../assets/images/sprint-3/fig-139-backend-test-evidence.png)
 
 *Figura 140 (SpotGo Driver Android App Test Evidence)*
 
-![Figura 140](assets/images/sprint-3/fig-140-driver-android-test-evidence.png)
+![Figura 140](../assets/images/sprint-3/fig-140-driver-android-test-evidence.png)
 
 *Figura 141 (SpotGo Parking Admin Flutter App Test Evidence)*
 
-![Figura 141](assets/images/sprint-3/fig-141-parking-admin-flutter-test-evidence.png)
+![Figura 141](../assets/images/sprint-3/fig-141-parking-admin-flutter-test-evidence.png)
 
 *Figura 142 (SpotGo Administration Web App Test Evidence)*
 
-![Figura 142](assets/images/sprint-3/fig-142-administration-web-test-evidence.png)
+![Figura 142](../assets/images/sprint-3/fig-142-administration-web-test-evidence.png)
 
 *Figura 143 (Landing Page Validation Evidence)*
 
-![Figura 143](assets/images/sprint-3/fig-143-landing-page-validation-evidence.png)
+![Figura 143](../assets/images/sprint-3/fig-143-landing-page-validation-evidence.png)
 
 #### *4.2.3.6. Execution Evidence for Sprint Review*
 
@@ -249,19 +249,19 @@ El conductor consultó las zonas cercanas en el mapa integrado con MapLibre y Op
 
 *Figura 144 (SpotGo Driver Android App: Nearby Zones and Navigation)*
 
-![Figura 144](assets/images/sprint-3/fig-144-driver-nearby-zones-navigation.png)
+![Figura 144](../assets/images/sprint-3/fig-144-driver-nearby-zones-navigation.png)
 
 *Figura 145 (SpotGo Driver Android App: Subscriptions and Receipts)*
 
-![Figura 145](assets/images/sprint-3/fig-145-driver-subscriptions-receipts.png)
+![Figura 145](../assets/images/sprint-3/fig-145-driver-subscriptions-receipts.png)
 
 *Figura 146 (SpotGo Driver Android App: Language and Accessibility)*
 
-![Figura 146](assets/images/sprint-3/fig-146-driver-language-accessibility.png)
+![Figura 146](../assets/images/sprint-3/fig-146-driver-language-accessibility.png)
 
 *Figura 147 (SpotGo Driver Android App: Local Data Synchronization)*
 
-![Figura 147](assets/images/sprint-3/fig-147-driver-local-data-sync.png)
+![Figura 147](../assets/images/sprint-3/fig-147-driver-local-data-sync.png)
 
 **SpotGo Parking Admin Flutter App**
 
@@ -269,15 +269,15 @@ El administrador consultó los indicadores de su estacionamiento y revisó la oc
 
 *Figura 148 (SpotGo Parking Admin Flutter App: Operational Dashboard)*
 
-![Figura 148](assets/images/sprint-3/fig-148-parking-admin-operational-dashboard.png)
+![Figura 148](../assets/images/sprint-3/fig-148-parking-admin-operational-dashboard.png)
 
 *Figura 149 (SpotGo Parking Admin Flutter App: Occupancy Reports)*
 
-![Figura 149](assets/images/sprint-3/fig-149-parking-admin-occupancy-reports.png)
+![Figura 149](../assets/images/sprint-3/fig-149-parking-admin-occupancy-reports.png)
 
 *Figura 150 (SpotGo Parking Admin Flutter App: B2B Billing)*
 
-![Figura 150](assets/images/sprint-3/fig-150-parking-admin-b2b-billing.png)
+![Figura 150](../assets/images/sprint-3/fig-150-parking-admin-b2b-billing.png)
 
 **SpotGo Administration Web App**
 
@@ -285,7 +285,7 @@ SuperAdmin registró un cliente empresarial y su cuenta Parking Admin desde el p
 
 *Figura 151 (SpotGo Administration Web App: B2B Onboarding and Account Activation)*
 
-![Figura 151](assets/images/sprint-3/fig-151-administration-web-b2b-onboarding.png)
+![Figura 151](../assets/images/sprint-3/fig-151-administration-web-b2b-onboarding.png)
 
 **Landing Page**
 
@@ -293,7 +293,7 @@ Durante el Sprint 3 se rediseñó la Landing Page como parte de la mejora contin
 
 *Figura 152 (SpotGo Landing Page: Promotional Video and Language Selector)*
 
-![Figura 152](assets/images/sprint-3/fig-152-landing-video-language-selector.png)
+![Figura 152](../assets/images/sprint-3/fig-152-landing-video-language-selector.png)
 
 **Preview Demonstration Video Link:**
 
@@ -316,15 +316,15 @@ El comprobante virtual de una reserva se obtiene en PDF. El contrato de facturac
 
 *Figura 153 (OpenAPI/Swagger: Occupancy Report Services)*
 
-![Figura 153](assets/images/sprint-3/fig-153-swagger-occupancy-reports.png)
+![Figura 153](../assets/images/sprint-3/fig-153-swagger-occupancy-reports.png)
 
 *Figura 154 (OpenAPI/Swagger: Subscriptions and Billing Documents)*
 
-![Figura 154](assets/images/sprint-3/fig-154-swagger-subscriptions-billing.png)
+![Figura 154](../assets/images/sprint-3/fig-154-swagger-subscriptions-billing.png)
 
 *Figura 155 (OpenAPI/Swagger: B2B Onboarding)*
 
-![Figura 155](assets/images/sprint-3/fig-155-swagger-b2b-onboarding.png)
+![Figura 155](../assets/images/sprint-3/fig-155-swagger-b2b-onboarding.png)
 
 #### *4.2.3.8. Software Deployment Evidence for Sprint Review*
 
@@ -342,15 +342,15 @@ Para reproducir la revisión web, el evaluador abre la URL del Static Site e ini
 
 *Figura 156 (Sprint 3: Deployment Evidence Landing Page)*
 
-![Figura 156](assets/images/sprint-3/fig-156-deployment-landing-page.png)
+![Figura 156](../assets/images/sprint-3/fig-156-deployment-landing-page.png)
 
 *Figura 157 (Sprint 3: Deployment Evidence Backend)*
 
-![Figura 157](assets/images/sprint-3/fig-157-deployment-backend.png)
+![Figura 157](../assets/images/sprint-3/fig-157-deployment-backend.png)
 
 *Figura 158 (Sprint 3: Deployment Evidence Administration Web App)*
 
-![Figura 158](assets/images/sprint-3/fig-158-deployment-administration-web.png)
+![Figura 158](../assets/images/sprint-3/fig-158-deployment-administration-web.png)
 
 **Distribución móvil mediante Firebase App Distribution**
 
@@ -376,11 +376,11 @@ Para reproducir la revisión web, el evaluador abre la URL del Static Site e ini
 
 *Figura 159 (Sprint 3: Firebase App Distribution Driver Android App)*
 
-![Figura 159](assets/images/sprint-3/fig-159-firebase-driver-android.png)
+![Figura 159](../assets/images/sprint-3/fig-159-firebase-driver-android.png)
 
 *Figura 160 (Sprint 3: Firebase App Distribution Parking Admin Flutter App)*
 
-![Figura 160](assets/images/sprint-3/fig-160-firebase-parking-admin-flutter.png)
+![Figura 160](../assets/images/sprint-3/fig-160-firebase-parking-admin-flutter.png)
 
 #### *4.2.3.9. Team Collaboration Insights during Sprint*
 
@@ -388,20 +388,20 @@ La colaboración de cierre abarcó los cinco repositorios del producto. El traba
 
 *Figura 161 (Sprint 3: Insights SpotGo Landing Page)*
 
-![Figura 161](assets/images/sprint-3/fig-161-insights-landing-page.png)
+![Figura 161](../assets/images/sprint-3/fig-161-insights-landing-page.png)
 
 *Figura 162 (Sprint 3: Insights SpotGo Backend)*
 
-![Figura 162](assets/images/sprint-3/fig-162-insights-backend.png)
+![Figura 162](../assets/images/sprint-3/fig-162-insights-backend.png)
 
 *Figura 163 (Sprint 3: Insights SpotGo Driver Android App)*
 
-![Figura 163](assets/images/sprint-3/fig-163-insights-driver-android.png)
+![Figura 163](../assets/images/sprint-3/fig-163-insights-driver-android.png)
 
 *Figura 164 (Sprint 3: Insights SpotGo Parking Admin Flutter App)*
 
-![Figura 164](assets/images/sprint-3/fig-164-insights-parking-admin-flutter.png)
+![Figura 164](../assets/images/sprint-3/fig-164-insights-parking-admin-flutter.png)
 
 *Figura 165 (Sprint 3: Insights SpotGo Administration Web App)*
 
-![Figura 165](assets/images/sprint-3/fig-165-insights-administration-web.png)
+![Figura 165](../assets/images/sprint-3/fig-165-insights-administration-web.png)
