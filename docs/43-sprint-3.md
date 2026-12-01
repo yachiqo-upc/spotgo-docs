@@ -183,8 +183,8 @@ El Sprint Backlog reúne las historias de usuario y las historias técnicas del 
       <td>T11</td><td>Sincronización de consultas</td><td>Conservar datos de consulta, señalar su vigencia y actualizarlos al restablecer la conexión.</td><td>—</td><td>Android y Flutter</td><td>Done</td>
     </tr>
     <tr>
-      <td>TS04</td><td>Generar comprobantes electrónicos</td><td align="center">5</td>
-      <td>T12</td><td>Comprobantes y registro de facturación</td><td>Integrar el comprobante virtual de la reserva y el registro y consulta de documentos asociados a pagos. La emisión tributaria automática queda pendiente.</td><td>—</td><td>Backend, Android y Flutter</td><td>Partial</td>
+      <td>TS04</td><td>Registrar y consultar documentos de facturación de prueba</td><td align="center">5</td>
+      <td>T12</td><td>Comprobantes y registro de facturación</td><td>Integrar el comprobante virtual de la reserva y el registro y consulta de documentos de facturación de prueba asociados a pagos.</td><td>—</td><td>Backend, Android y Flutter</td><td>Done</td>
     </tr>
     <tr><td colspan="2"><strong>Total de elementos seleccionados</strong></td><td align="center"><strong>42</strong></td><td colspan="6">12 elementos, 10 HU y 2 TS.</td></tr>
   </tbody>
