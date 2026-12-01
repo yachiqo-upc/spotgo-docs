@@ -128,7 +128,7 @@ La Leadership-and-Collaboration Matrix (LACX) refleja las responsabilidades del 
 
 El Sprint Backlog reúne las historias de usuario y las historias técnicas del Product Backlog asignadas al Sprint 3. El panel SuperAdmin forma parte del objetivo de cierre e integra los flujos de alta empresarial y habilitación de cuentas de US14 y US15, contabilizados en el Sprint 2.
 
-**Trello Board Link:**
+**Trello Board Link:** [https://trello.com/invite/b/6aa6e46ebebf57986f7fcd37/ATTIc1ae2804c4145e3b8bfd53325b170b9bFBAEB587/spotgo-trello-board](https://trello.com/invite/b/6aa6e46ebebf57986f7fcd37/ATTIc1ae2804c4145e3b8bfd53325b170b9bFBAEB587/spotgo-trello-board)
 
 *Figura 138 (Trello Board: Sprint Backlog 3)*
 
