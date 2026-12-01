@@ -30,42 +30,42 @@
 
 ### 4.3.2. Registro de Entrevistas
 
-**Validation Interviews Link:**
+**Validation Interviews Link:** [Ver videos de las entrevistas](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQC8v8oQSdNNSoOjYpeD_38RAamfsPYGR9S9tKd3PxdhJ7k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=UP8SeQ)
 
 **Primer Segmento Objetivo (Administradores de estacionamientos)**
 
 ***Entrevista 1***
 
-| Screenshot: |  |
+| Screenshot: | ![Entrevista S1 1](../assets/images/interviews/validation/entrevista-1-1.png) |
 | --- | --- |
-| Inicia: |  |
-| Duración: |  |
-| Nombre completo: |  |
-| Edad: |  |
-| Distrito: |  |
-| Resumen: |  |
+| Inicia: | 0:00 |
+| Duración: | 11:47 |
+| Nombre completo: | Mario Álvarez Pérez |
+| Edad: | 23 años |
+| Distrito: | Lince |
+| Resumen: | Mario indica que en el Dashboard revisaría primero el porcentaje de ocupación, los espacios disponibles y las alertas, porque le permiten saber si pueden recibir más vehículos. Considera que la información está bien organizada y es fácil de encontrar, aunque sugiere destacar más las alertas importantes. En Live Occupancy valora poder diferenciar espacios disponibles, ocupados y no habilitados, pero para confiar en los datos necesita ver la hora de la última actualización y recibir un aviso si algún sensor deja de funcionar. Sobre las alertas, le resulta fácil identificarlas cuando muestran el tipo de problema y su importancia, y para cerrarlas con confianza espera una confirmación de que el problema se solucionó y un pequeño historial que indique cuándo ocurrió y quién lo atendió. Para configurar una zona necesitaría conocer su nombre, capacidad, horarios y reglas, y le daría seguridad revisar todo antes de guardar, recibir un mensaje de confirmación y poder consultar después la configuración guardada. En el registro de invitados considera necesarios la placa, la selección del espacio y la confirmación del ingreso; le gustaría que la selección del espacio fuera más rápida y que se vea claramente cuáles están disponibles para no elegir uno ocupado. Antes de cargar el plano espera conocer los formatos aceptados y el límite de tamaño, contar con una vista previa y recibir una notificación al terminar para verificar que corresponde a su estacionamiento. En Billing revisaría primero el RUC, la razón social, la dirección, el importe, la fecha y el estado de las facturas, y le daría seguridad poder verificar los datos tributarios antes de guardar y ver una confirmación de la actualización. En el inicio de sesión espera un acceso sencillo y seguro, que después se identifique claramente su cuenta de administrador y el estacionamiento asignado, y que haya mensajes comprensibles ante una contraseña incorrecta o falta de permisos. Finalmente, lo que más le gustó fue poder revisar ocupación y alertas desde una sola aplicación, y recomienda dar mayor relevancia a las confirmaciones de las acciones y mostrar cuándo se actualizaron los datos. |
 
 ***Entrevista 2***
 
-| Screenshot: |  |
+| Screenshot: | ![Entrevista S1 2](../assets/images/interviews/validation/entrevista-1-2.png) |
 | --- | --- |
-| Inicia: |  |
-| Duración: |  |
-| Nombre completo: |  |
-| Edad: |  |
-| Distrito: |  |
-| Resumen: |  |
+| Inicia: | 11:49 |
+| Duración: | 13:58 |
+| Nombre completo: | Joaquín Enrique Aguilar |
+| Edad: | 26 años |
+| Distrito: | Surco |
+| Resumen: | Joaquín vive en Surco y trabaja como administrador de una playa de estacionamiento en Miraflores. Indica que en el panel operativo busca primero cuántos espacios están libres frente a los ocupados y si hay alguna incidencia en la puerta de entrada o salida; le resulta muy cómodo ubicar la ocupación general por los porcentajes y números grandes, aunque le toma más tiempo cruzar los autos que están dentro con los que ya pagaron o llevan mucho tiempo sin salir. Considera que la ocupación se muestra de forma limpia y con colores claros, pero para confiar en ella necesita la hora exacta de la última actualización, saber si es en tiempo real y poder diferenciar vehículos por hora, abonados mensuales e invitados, además de saber si se cuentan las reservas que aún no llegan. Sobre el flujo de incidencias, lo considera correcto pero algo apresurado y sugiere hacerlo por pasos; le falta contexto operativo, como la zona exacta, el tiempo que lleva abierta la alerta y si su equipo ya la está atendiendo. Para configurar una zona necesitaría tener a mano el aforo, la tarifa base, la tolerancia en minutos y el horario, ya que las tarifas cambian entre día, noche, fines de semana y feriados; le daría seguridad una vista previa o resumen antes de guardar e incluso una simulación del cobro a un auto que permanece dos horas. En el registro de invitados considera indispensables la placa, el nombre de la empresa y el tiempo de vigencia, pero pide agilidad en la entrada: que al digitar la placa se autocompleten los datos si ya vino antes, que el motivo o anfitrión sea un desplegable y que el pase sea un QR de un solo uso. En los reportes revisa primero los ingresos totales y la cantidad de tickets o salidas para que cuadre el día, y luego las horas pico, que le sirven para reforzar personal o lanzar promociones en horas de baja ocupación. Antes de cargar el plano espera ver los formatos aceptados (imágenes, CAD, PDF), el peso máximo e instrucciones, y después una vista previa con zoom para verificar pasillos, accesos y numeración de cajones. Tras generar el mapa digital espera que los espacios sean interactivos, poder asignarlos a una zona y ver su estado, conocer el aforo real sin cajones sueltos por asignar y contar con un botón claro de "publicar" o "activar el mapa" que se refleje de inmediato en el panel operativo. En facturación B2B revisaría el RUC, la razón social, el domicilio fiscal y el correo de comprobantes y XML, y le daría tranquilidad una validación automática del RUC (estado "activo" y "habido") y una vista previa del encabezado de la factura antes de emitir el lote del mes. Finalmente, en el acceso espera un ingreso rápido y seguro y que se limiten bien los permisos: que un operario de garita no pueda cambiar tarifas ni borrar reportes, y que le baste ver su nombre, la sede que gestiona y una etiqueta de "Administrador" con los módulos de configuración y reportes para saber que entró con el rol correcto. |
 
 ***Entrevista 3***
 
-| Screenshot: |  |
+| Screenshot: | ![Entrevista S1 3](../assets/images/interviews/validation/entrevista-1-3.png) |
 | --- | --- |
-| Inicia: |  |
-| Duración: |  |
-| Nombre completo: |  |
-| Edad: |  |
-| Distrito: |  |
-| Resumen: |  |
+| Inicia: | 25:48 |
+| Duración: | 17:41 |
+| Nombre completo: | Abigail Goñe |
+| Edad: | 21 años |
+| Distrito: | Jesús María |
+| Resumen: | Abigail señala que en el panel operativo revisaría primero la cantidad de vehículos, los espacios disponibles, el porcentaje de ocupación y las incidencias pendientes, y le gustaría que esta información estuviera centralizada y diferenciada por colores. Considera interesante la visualización de la ocupación, pero necesitaría conocer la última actualización, si los datos son en tiempo real y si hay problemas de comunicación con los dispositivos, además de distinguir espacios ocupados, disponibles, reservados y fuera de servicio. En las alertas espera que indiquen qué ocurrió, dónde, a qué hora y con qué prioridad, que el sistema sugiera una acción y permita asignar un responsable, y que antes de cerrarlas se registre la solución aplicada y se confirme que el problema se resolvió, manteniendo un historial. Para configurar una zona necesitaría la ubicación, capacidad, tipos de vehículos permitidos, horarios, restricciones de acceso y tarifas; le daría seguridad una vista previa antes de guardar, advertencias de reglas incompatibles y una confirmación de cuándo entrarán en funcionamiento los cambios. En el registro de invitados considera necesarios el nombre, la matrícula, quién autoriza el ingreso y el tiempo de permanencia, pero pide rapidez en horas de alta afluencia, con búsqueda de invitados previos, autocompletado y autorizaciones anticipadas mediante QR o matrícula. En los reportes revisaría primero la ocupación por horarios y días, luego ingresos, tiempo promedio de permanencia, rotación e incidencias, para optimizar espacios, tarifas, turnos y rentabilidad, y valora poder exportarlos a Excel o PDF. Antes de cargar el plano necesita conocer los formatos permitidos, el tamaño máximo y la resolución recomendada, y después una vista previa, una confirmación de procesamiento, la fecha de registro y la posibilidad de reemplazarlo. Tras generar el mapa digital espera un mapa interactivo con plazas, zonas, accesos y salidas, poder corregir manualmente elementos mal identificados, realizar una prueba antes de operar y recibir una confirmación de que está validado, publicado y operativo. En facturación B2B revisaría la razón social, el RUC, el domicilio fiscal, el correo de facturación, el importe y los impuestos, además del historial de facturas, pagos y vencimientos, y le daría confianza validar los datos con SUNAT y ver cómo aparecerán en la factura. Finalmente, en el acceso espera un ingreso rápido, sencillo y seguro, visualizar su nombre, rol, empresa y estacionamiento asignado, permisos más limitados para un operario y un historial de accesos y modificaciones. |
 
 **Segundo Segmento Objetivo (Conductores)**
 
@@ -73,7 +73,7 @@
 
 | Screenshot: | ![Entrevista S2 1](../assets/images/interviews/validation/entrevista-2-1.png) |
 | --- | --- |
-| Inicia: |  |
+| Inicia: | 43:30 |
 | Duración: | 12:49 |
 | Nombre completo: | Alberto Costa Franca |
 | Edad: | 28 años |
@@ -84,7 +84,7 @@
 
 | Screenshot: | ![Entrevista S2 2](../assets/images/interviews/validation/entrevista-2-2.png) |
 | --- | --- |
-| Inicia: |  |
+| Inicia: | 56:20 |
 | Duración: | 13:17 |
 | Nombre completo: | Óscar Vara |
 | Edad: | 21 años |
@@ -93,9 +93,9 @@
 
 ***Entrevista 3***
 
-| Screenshot: |  |
+| Screenshot: | ![Entrevista S2 3](../assets/images/interviews/validation/entrevista-2-3.png) |
 | --- | --- |
-| Inicia: |  |
+| Inicia: | 1:09:36 |
 | Duración: |  |
 | Nombre completo: |  |
 | Edad: |  |
