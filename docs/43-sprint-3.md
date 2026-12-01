@@ -269,7 +269,7 @@ Durante el Sprint 3 también se integró la consulta de los términos y condicio
 
 *Figura 147A (SpotGo Driver Android App: Terms and Conditions from Sign Up)*
 
-![Figura 147A](../assets/images/sprint-3/fig-147a-driver-sign-up-terms.png)
+<img src="../assets/images/sprint-3/fig-147a-driver-sign-up-terms.png" alt="Figura 147A" width="450" style="width: 450px; max-width: 100%; height: auto;">
 
 **SpotGo Parking Admin Flutter App**
 
